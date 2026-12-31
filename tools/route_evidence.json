@@ -1,0 +1,3164 @@
+{
+  "re3dry": {
+    "title": "FCC / re3 annual report 2024–25, p. 17",
+    "kind": "Regional service",
+    "url": "https://re3.fccenvironment.co.uk/wp-content/uploads/2025/09/4517-RE3-Annual-Report-2024-final.pdf#page=17",
+    "note": "Kerbside mixed recycling is sorted at the Smallmead MRF in Reading. The report describes transfer stations on the way.",
+    "rows": [
+      [
+        "Bracknell Forest Borough Council",
+        53,
+        -1,
+        0,
+        "F C C Environment ( Berkshire ) Limited",
+        "RG20RP",
+        "Materials recovery facility",
+        7046760
+      ],
+      [
+        "Reading Borough Council",
+        53,
+        -1,
+        0,
+        "F C C Environment ( Berkshire ) Limited",
+        "RG20RP",
+        "Materials recovery facility",
+        9754740
+      ],
+      [
+        "Wokingham Council",
+        55,
+        -1,
+        0,
+        "F C C Environment ( Berkshire ) Limited",
+        "RG20RP",
+        "Materials recovery facility",
+        9897530
+      ]
+    ]
+  },
+  "re3green": {
+    "title": "FCC / re3 annual report 2024–25, p. 17",
+    "kind": "Regional service",
+    "url": "https://re3.fccenvironment.co.uk/wp-content/uploads/2025/09/4517-RE3-Annual-Report-2024-final.pdf#page=17",
+    "note": "Green waste goes to the Sutton Courtenay compost pad. The report describes transfer stations on the way.",
+    "rows": [
+      [
+        "Bracknell Forest Borough Council",
+        106,
+        -1,
+        3,
+        "F C C (UK) Limited",
+        "OX144PW",
+        "Windrow or other composting",
+        7165350
+      ],
+      [
+        "Reading Borough Council",
+        102,
+        -1,
+        3,
+        "F C C (UK) Limited",
+        "OX144PW",
+        "Windrow or other composting",
+        6376370
+      ],
+      [
+        "Wokingham Council",
+        106,
+        -1,
+        3,
+        "F C C (UK) Limited",
+        "OX144PW",
+        "Windrow or other composting",
+        12640100
+      ]
+    ]
+  },
+  "re3land": {
+    "title": "FCC / re3 annual report 2024–25, p. 17",
+    "kind": "Regional service",
+    "url": "https://re3.fccenvironment.co.uk/wp-content/uploads/2025/09/4517-RE3-Annual-Report-2024-final.pdf#page=17",
+    "note": "Unsuitable residual waste goes to Sutton Courtenay landfill. The report describes transfer stations on the way.",
+    "rows": [
+      [
+        "Bracknell Forest Borough Council",
+        108,
+        -1,
+        5,
+        "Waste Recycling Group (Central) Limited",
+        "OX144PW",
+        "Non-hazardous landfill",
+        6453370
+      ],
+      [
+        "Reading Borough Council",
+        104,
+        -1,
+        5,
+        "Waste Recycling Group (Central) Limited",
+        "OX144PW",
+        "Non-hazardous landfill",
+        9285410
+      ],
+      [
+        "Wokingham Council",
+        108,
+        -1,
+        5,
+        "Waste Recycling Group (Central) Limited",
+        "OX144PW",
+        "Non-hazardous landfill",
+        2079480
+      ]
+    ]
+  },
+  "re3heat": {
+    "title": "FCC / re3 annual report 2024–25, p. 17",
+    "kind": "Regional service",
+    "url": "https://re3.fccenvironment.co.uk/wp-content/uploads/2025/09/4517-RE3-Annual-Report-2024-final.pdf#page=17",
+    "note": "Most residual waste goes to Lakeside for energy recovery. The report describes transfer stations on the way.",
+    "rows": [
+      [
+        "Bracknell Forest Borough Council",
+        111,
+        -1,
+        5,
+        "Lakeside Energy From Waste Limited",
+        "SL30EG",
+        "Incineration with energy recovery",
+        14482510
+      ],
+      [
+        "Reading Borough Council",
+        108,
+        -1,
+        5,
+        "Lakeside Energy From Waste Limited",
+        "SL30EG",
+        "Incineration with energy recovery",
+        23179040
+      ],
+      [
+        "Wokingham Council",
+        113,
+        -1,
+        5,
+        "Lakeside Energy From Waste Limited",
+        "SL30EG",
+        "Incineration with energy recovery",
+        23449630
+      ]
+    ]
+  },
+  "re3reject": {
+    "title": "FCC / re3 annual report 2024–25, pp. 17 and 21",
+    "kind": "Regional service",
+    "url": "https://re3.fccenvironment.co.uk/wp-content/uploads/2025/09/4517-RE3-Annual-Report-2024-final.pdf#page=21",
+    "note": "Smallmead sorts the partnership’s mixed recycling. The destination table identifies Lakeside for MRF rejects. This supports the facility name, not the table’s office postcode.",
+    "rows": [
+      [
+        "Bracknell Forest Borough Council",
+        55,
+        53,
+        0,
+        "Lakeside Energy From Waste Limited",
+        "SL30EG",
+        "Incineration with energy recovery",
+        1225440,
+        "F C C Environment ( Berkshire ) Limited",
+        "RG20RP"
+      ],
+      [
+        "Reading Borough Council",
+        55,
+        53,
+        0,
+        "Lakeside Energy From Waste Limited",
+        "SL30EG",
+        "Incineration with energy recovery",
+        1695740,
+        "F C C Environment ( Berkshire ) Limited",
+        "RG20RP"
+      ],
+      [
+        "Wokingham Council",
+        57,
+        55,
+        0,
+        "Lakeside Energy From Waste Limited",
+        "SL30EG",
+        "Incineration with energy recovery",
+        1740150,
+        "F C C Environment ( Berkshire ) Limited",
+        "RG20RP"
+      ]
+    ]
+  },
+  "re3office": {
+    "title": "FCC / re3 annual report 2024–25, p. 21",
+    "kind": "Context only",
+    "url": "https://re3.fccenvironment.co.uk/wp-content/uploads/2025/09/4517-RE3-Annual-Report-2024-final.pdf#page=21",
+    "note": "The supplier table uses head-office postcodes. Matching a supplier does not establish a processing location.",
+    "rows": [
+      [
+        "Bracknell Forest Borough Council",
+        8,
+        -1,
+        1,
+        "Countrystyle Recycling Ltd",
+        "ME98SR",
+        "Reprocessor - recycling",
+        2355070
+      ],
+      [
+        "Bracknell Forest Borough Council",
+        16,
+        -1,
+        1,
+        "Sweeep Kuusakoski Ltd",
+        "ME102QB",
+        "Reprocessor - recycling",
+        85130
+      ],
+      [
+        "Bracknell Forest Borough Council",
+        22,
+        -1,
+        1,
+        "Mercury Recycling Limited",
+        "M171HW",
+        "Reprocessor - recycling",
+        1620
+      ],
+      [
+        "Bracknell Forest Borough Council",
+        24,
+        -1,
+        1,
+        "Van Werven U K Ltd",
+        "YO86EG",
+        "Reprocessor - recycling",
+        38400
+      ],
+      [
+        "Bracknell Forest Borough Council",
+        32,
+        -1,
+        1,
+        "ENVA ENGLAND SPECIALIST WASTE LIMITED",
+        "NG228UA",
+        "Reprocessor - recycling",
+        14380
+      ],
+      [
+        "Bracknell Forest Borough Council",
+        46,
+        -1,
+        1,
+        "Other/Exempt",
+        "CT47BA",
+        "Reuse",
+        1870
+      ],
+      [
+        "Reading Borough Council",
+        8,
+        -1,
+        1,
+        "Countrystyle Recycling Ltd",
+        "ME98SR",
+        "Reprocessor - recycling",
+        2346560
+      ],
+      [
+        "Reading Borough Council",
+        16,
+        -1,
+        1,
+        "Sweeep Kuusakoski Ltd",
+        "ME102QB",
+        "Reprocessor - recycling",
+        73640
+      ],
+      [
+        "Reading Borough Council",
+        24,
+        -1,
+        1,
+        "Mercury Recycling Limited",
+        "M171HW",
+        "Reprocessor - recycling",
+        1000
+      ],
+      [
+        "Reading Borough Council",
+        26,
+        -1,
+        1,
+        "Van Werven U K Ltd",
+        "YO86EG",
+        "Reprocessor - recycling",
+        40170
+      ],
+      [
+        "Reading Borough Council",
+        34,
+        -1,
+        1,
+        "ENVA ENGLAND SPECIALIST WASTE LIMITED",
+        "NG228UA",
+        "Reprocessor - recycling",
+        16370
+      ],
+      [
+        "Reading Borough Council",
+        46,
+        -1,
+        1,
+        "Other/Exempt",
+        "CT47BA",
+        "Reuse",
+        4180
+      ],
+      [
+        "Wokingham Council",
+        8,
+        -1,
+        1,
+        "Countrystyle Recycling Ltd",
+        "ME98SR",
+        "Reprocessor - recycling",
+        3384410
+      ],
+      [
+        "Wokingham Council",
+        18,
+        -1,
+        1,
+        "Sweeep Kuusakoski Ltd",
+        "ME102QB",
+        "Reprocessor - recycling",
+        113040
+      ],
+      [
+        "Wokingham Council",
+        24,
+        -1,
+        1,
+        "Mercury Recycling Limited",
+        "M171HW",
+        "Reprocessor - recycling",
+        1810
+      ],
+      [
+        "Wokingham Council",
+        26,
+        -1,
+        1,
+        "Van Werven U K Ltd",
+        "YO86EG",
+        "Reprocessor - recycling",
+        56760
+      ],
+      [
+        "Wokingham Council",
+        36,
+        -1,
+        1,
+        "ENVA ENGLAND SPECIALIST WASTE LIMITED",
+        "NG228UA",
+        "Reprocessor - recycling",
+        22330
+      ],
+      [
+        "Wokingham Council",
+        48,
+        -1,
+        1,
+        "Other/Exempt",
+        "CT47BA",
+        "Reuse",
+        4590
+      ]
+    ]
+  },
+  "re3mills": {
+    "title": "FCC / re3 annual report 2024–25, p. 21",
+    "kind": "Context only",
+    "url": "https://re3.fccenvironment.co.uk/wp-content/uploads/2025/09/4517-RE3-Annual-Report-2024-final.pdf#page=21",
+    "note": "The reprocessor list gives head-office postcodes. The route from the sorting plant needs a separate receiving-site record.",
+    "rows": [
+      [
+        "Bracknell Forest Borough Council",
+        68,
+        53,
+        0,
+        "Palm Paper Limited",
+        "PE343AL",
+        "Reprocessor - recycling",
+        318410,
+        "F C C Environment ( Berkshire ) Limited",
+        "RG20RP"
+      ],
+      [
+        "Bracknell Forest Borough Council",
+        70,
+        53,
+        0,
+        "Smurfit Kappa UK Ltd",
+        "ME65AX",
+        "Reprocessor - recycling",
+        99220,
+        "F C C Environment ( Berkshire ) Limited",
+        "RG20RP"
+      ],
+      [
+        "Bracknell Forest Borough Council",
+        85,
+        53,
+        0,
+        "Amg Resources Ltd",
+        "SA152HD",
+        "Reprocessor - recycling",
+        163560,
+        "F C C Environment ( Berkshire ) Limited",
+        "RG20RP"
+      ],
+      [
+        "Bracknell Forest Borough Council",
+        91,
+        53,
+        0,
+        "Other/Exempt",
+        "S253AF",
+        "Exporter - recycling",
+        132210,
+        "F C C Environment ( Berkshire ) Limited",
+        "RG20RP"
+      ],
+      [
+        "Reading Borough Council",
+        68,
+        53,
+        0,
+        "Palm Paper Limited",
+        "PE343AL",
+        "Reprocessor - recycling",
+        441460,
+        "F C C Environment ( Berkshire ) Limited",
+        "RG20RP"
+      ],
+      [
+        "Reading Borough Council",
+        70,
+        53,
+        0,
+        "Smurfit Kappa UK Ltd",
+        "ME65AX",
+        "Reprocessor - recycling",
+        137810,
+        "F C C Environment ( Berkshire ) Limited",
+        "RG20RP"
+      ],
+      [
+        "Reading Borough Council",
+        83,
+        53,
+        0,
+        "Amg Resources Ltd",
+        "SA152HD",
+        "Reprocessor - recycling",
+        227090,
+        "F C C Environment ( Berkshire ) Limited",
+        "RG20RP"
+      ],
+      [
+        "Reading Borough Council",
+        89,
+        53,
+        0,
+        "Other/Exempt",
+        "S253AF",
+        "Reprocessor - recycling",
+        183350,
+        "F C C Environment ( Berkshire ) Limited",
+        "RG20RP"
+      ],
+      [
+        "Wokingham Council",
+        70,
+        55,
+        0,
+        "Palm Paper Limited",
+        "PE343AL",
+        "Reprocessor - recycling",
+        448190,
+        "F C C Environment ( Berkshire ) Limited",
+        "RG20RP"
+      ],
+      [
+        "Wokingham Council",
+        72,
+        55,
+        0,
+        "Smurfit Kappa UK Ltd",
+        "ME65AX",
+        "Reprocessor - recycling",
+        137830,
+        "F C C Environment ( Berkshire ) Limited",
+        "RG20RP"
+      ],
+      [
+        "Wokingham Council",
+        87,
+        55,
+        0,
+        "Amg Resources Ltd",
+        "SA152HD",
+        "Reprocessor - recycling",
+        228400,
+        "F C C Environment ( Berkshire ) Limited",
+        "RG20RP"
+      ],
+      [
+        "Wokingham Council",
+        93,
+        55,
+        0,
+        "Other/Exempt",
+        "S253AF",
+        "Exporter - recycling",
+        185810,
+        "F C C Environment ( Berkshire ) Limited",
+        "RG20RP"
+      ]
+    ]
+  },
+  "wig": {
+    "title": "Wigan FOI 17876, 2025",
+    "kind": "Council",
+    "url": "https://www.wigan.gov.uk/Docs/PDF/Council/Disclosure-Logs/2025/17876.pdf",
+    "note": "Wigan identifies 144 Manchester Road, Carrington as a paper and card processing location. Its response describes the current contract at the date of the reply.",
+    "rows": [
+      [
+        "Wigan MBC",
+        68,
+        -1,
+        1,
+        "SAICA Natur UK Limited",
+        "M314QN",
+        "Reprocessor - recycling",
+        19400
+      ],
+      [
+        "Wigan MBC",
+        311,
+        -1,
+        0,
+        "Other/Exempt",
+        "M314QN",
+        "Materials recovery facility",
+        2535340
+      ],
+      [
+        "Wigan MBC",
+        374,
+        -1,
+        0,
+        "SAICA Natur UK Limited",
+        "M314QN",
+        "Materials recovery facility",
+        2881410
+      ]
+    ]
+  },
+  "wigend": {
+    "title": "Wigan FOI 17876, 2025",
+    "kind": "Destination only",
+    "url": "https://www.wigan.gov.uk/Docs/PDF/Council/Disclosure-Logs/2025/17876.pdf",
+    "note": "Palm Paper at King’s Lynn is an end destination. The reply does not specify the preceding handoff.",
+    "rows": [
+      [
+        "Wigan MBC",
+        377,
+        374,
+        0,
+        "Palm Paper Limited",
+        "PE343AL",
+        "Reprocessor - recycling",
+        473080,
+        "SAICA Natur UK Limited",
+        "M314QN"
+      ]
+    ]
+  },
+  "summer24": {
+    "title": "Somerset tracker 2024–25, p. 8",
+    "kind": "Council",
+    "url": "https://somersetcc.sharepoint.com/:b:/s/SCCPublic/IQBnAPor5UEFRrYh_xl_9IFDAesINV7IoAYYqNFwKgmJcXg?e=9QmFBY&download=1#page=8",
+    "note": "The council names Living Fuels, Hockwold. The published tonnage also agrees to two decimal places. Both publications may draw on the same return.",
+    "rows": [
+      [
+        "Somerset Council",
+        24,
+        -1,
+        1,
+        "Other/Exempt",
+        "IP264JQ",
+        "Reprocessor - recycling",
+        16170
+      ]
+    ]
+  },
+  "summer40": {
+    "title": "Somerset tracker 2024–25, p. 8",
+    "kind": "Council",
+    "url": "https://somersetcc.sharepoint.com/:b:/s/SCCPublic/IQBnAPor5UEFRrYh_xl_9IFDAesINV7IoAYYqNFwKgmJcXg?e=9QmFBY&download=1#page=8",
+    "note": "The council names Sims, Plymouth. The published tonnage also agrees to two decimal places. Both publications may draw on the same return.",
+    "rows": [
+      [
+        "Somerset Council",
+        40,
+        -1,
+        1,
+        "Simsmetal Uk Limited",
+        "PL40HN",
+        "Reprocessor - recycling",
+        120760
+      ]
+    ]
+  },
+  "summer44": {
+    "title": "Somerset tracker 2024–25, p. 8",
+    "kind": "Council",
+    "url": "https://somersetcc.sharepoint.com/:b:/s/SCCPublic/IQBnAPor5UEFRrYh_xl_9IFDAesINV7IoAYYqNFwKgmJcXg?e=9QmFBY&download=1#page=8",
+    "note": "The council names Sims, Newport. The published tonnage also agrees to two decimal places. Both publications may draw on the same return.",
+    "rows": [
+      [
+        "Somerset Council",
+        44,
+        -1,
+        1,
+        "Sims Group U K  Ltd",
+        "NP202WE",
+        "Reprocessor - recycling",
+        1007460
+      ]
+    ]
+  },
+  "summer52": {
+    "title": "Somerset tracker 2024–25, p. 2",
+    "kind": "Council",
+    "url": "https://somersetcc.sharepoint.com/:b:/s/SCCPublic/IQBnAPor5UEFRrYh_xl_9IFDAesINV7IoAYYqNFwKgmJcXg?e=9QmFBY&download=1#page=2",
+    "note": "The council names Palm Paper, King’s Lynn. The published tonnage also agrees to two decimal places. Both publications may draw on the same return.",
+    "rows": [
+      [
+        "Somerset Council",
+        52,
+        -1,
+        1,
+        "Palm Paper Limited",
+        "PE343AL",
+        "Reprocessor - recycling",
+        986280
+      ]
+    ]
+  },
+  "summer54": {
+    "title": "Somerset tracker 2024–25, p. 4",
+    "kind": "Council",
+    "url": "https://somersetcc.sharepoint.com/:b:/s/SCCPublic/IQBnAPor5UEFRrYh_xl_9IFDAesINV7IoAYYqNFwKgmJcXg?e=9QmFBY&download=1#page=4",
+    "note": "The council names Recresco, Cwmbran. The published tonnage also agrees to two decimal places. Both publications may draw on the same return.",
+    "rows": [
+      [
+        "Somerset Council",
+        54,
+        -1,
+        1,
+        "Recresco Limited - Cwmbran",
+        "NP445BE",
+        "Reprocessor - recycling",
+        10810920
+      ]
+    ]
+  },
+  "summer72": {
+    "title": "Somerset tracker 2024–25, p. 10",
+    "kind": "Council",
+    "url": "https://somersetcc.sharepoint.com/:b:/s/SCCPublic/IQBnAPor5UEFRrYh_xl_9IFDAesINV7IoAYYqNFwKgmJcXg?e=9QmFBY&download=1#page=10",
+    "note": "The council names S Roberts & Son, Bridgwater. The published tonnage also agrees to two decimal places. Both publications may draw on the same return.",
+    "rows": [
+      [
+        "Somerset Council",
+        72,
+        -1,
+        1,
+        "S Roberts & Son ( Bridgwater) Limted",
+        "TA64AG",
+        "Reprocessor - recycling",
+        1067280
+      ]
+    ]
+  },
+  "summer218": {
+    "title": "Somerset tracker 2024–25, p. 10",
+    "kind": "Council",
+    "url": "https://somersetcc.sharepoint.com/:b:/s/SCCPublic/IQBnAPor5UEFRrYh_xl_9IFDAesINV7IoAYYqNFwKgmJcXg?e=9QmFBY&download=1#page=10",
+    "note": "The council names Trident energy recovery, Cardiff. The published tonnage also agrees to two decimal places. Both publications may draw on the same return.",
+    "rows": [
+      [
+        "Somerset Council",
+        218,
+        -1,
+        5,
+        "Viridor Waste Management Ltd",
+        "CF245EN",
+        "Incineration with energy recovery",
+        5741120
+      ]
+    ]
+  },
+  "summer319": {
+    "title": "Somerset tracker 2024–25, p. 6",
+    "kind": "Council",
+    "url": "https://somersetcc.sharepoint.com/:b:/s/SCCPublic/IQBnAPor5UEFRrYh_xl_9IFDAesINV7IoAYYqNFwKgmJcXg?e=9QmFBY&download=1#page=6",
+    "note": "The council names Fiberight, Swansea. The published tonnage also agrees to two decimal places. Both publications may draw on the same return.",
+    "rows": [
+      [
+        "Somerset Council",
+        319,
+        -1,
+        1,
+        "Fiberight Limited",
+        "SA54SF",
+        "Reprocessor - recycling",
+        8460
+      ]
+    ]
+  },
+  "summer440": {
+    "title": "Somerset tracker 2024–25, p. 9",
+    "kind": "Council",
+    "url": "https://somersetcc.sharepoint.com/:b:/s/SCCPublic/IQBnAPor5UEFRrYh_xl_9IFDAesINV7IoAYYqNFwKgmJcXg?e=9QmFBY&download=1#page=9",
+    "note": "The council names Kronospan, Wrexham. The published tonnage also agrees to two decimal places. Both publications may draw on the same return.",
+    "rows": [
+      [
+        "Somerset Council",
+        440,
+        -1,
+        5,
+        "Kronospan",
+        "LL145NT",
+        "Other Method",
+        33270
+      ]
+    ]
+  },
+  "summer449": {
+    "title": "Somerset tracker 2024–25, p. 3",
+    "kind": "Council",
+    "url": "https://somersetcc.sharepoint.com/:b:/s/SCCPublic/IQBnAPor5UEFRrYh_xl_9IFDAesINV7IoAYYqNFwKgmJcXg?e=9QmFBY&download=1#page=3",
+    "note": "The council names URM, Tilbury. The published tonnage also agrees to two decimal places. Both publications may draw on the same return.",
+    "rows": [
+      [
+        "Somerset Council",
+        449,
+        -1,
+        1,
+        "Other/Exempt",
+        "RM187HS",
+        "Reprocessor - recycling",
+        48800
+      ]
+    ]
+  },
+  "summer207": {
+    "title": "Somerset tracker 2024–25",
+    "kind": "Council",
+    "url": "https://somersetcc.sharepoint.com/:b:/s/SCCPublic/IQBnAPor5UEFRrYh_xl_9IFDAesINV7IoAYYqNFwKgmJcXg?e=9QmFBY&download=1#page=6",
+    "note": "The council names Walpole digestion. The tracker and the return count different stages or groupings, so use this as destination evidence only for the council’s stream.",
+    "rows": [
+      [
+        "Somerset Council",
+        207,
+        -1,
+        2,
+        "Viridor Waste (Somerset) Ltd",
+        "TA64TF",
+        "Anaerobic or Aerobic Digestion Segregated",
+        22438030
+      ]
+    ]
+  },
+  "summer213": {
+    "title": "Somerset tracker 2024–25",
+    "kind": "Council",
+    "url": "https://somersetcc.sharepoint.com/:b:/s/SCCPublic/IQBnAPor5UEFRrYh_xl_9IFDAesINV7IoAYYqNFwKgmJcXg?e=9QmFBY&download=1#page=6",
+    "note": "The council names Dimmer composting. The tracker and the return count different stages or groupings, so use this as destination evidence only for the council’s stream.",
+    "rows": [
+      [
+        "Somerset Council",
+        213,
+        -1,
+        3,
+        "Viridor Waste (somerset) Ltd",
+        "BA77NR",
+        "Windrow or other composting",
+        18111630
+      ]
+    ]
+  },
+  "summer215": {
+    "title": "Somerset tracker 2024–25",
+    "kind": "Council",
+    "url": "https://somersetcc.sharepoint.com/:b:/s/SCCPublic/IQBnAPor5UEFRrYh_xl_9IFDAesINV7IoAYYqNFwKgmJcXg?e=9QmFBY&download=1#page=6",
+    "note": "The council names Walpole composting. The tracker and the return count different stages or groupings, so use this as destination evidence only for the council’s stream.",
+    "rows": [
+      [
+        "Somerset Council",
+        215,
+        -1,
+        3,
+        "Viridor Waste (Somerset) Ltd",
+        "TA64TF",
+        "Windrow or other composting",
+        30095280
+      ]
+    ]
+  },
+  "summer239": {
+    "title": "Somerset tracker 2024–25",
+    "kind": "Council",
+    "url": "https://somersetcc.sharepoint.com/:b:/s/SCCPublic/IQBnAPor5UEFRrYh_xl_9IFDAesINV7IoAYYqNFwKgmJcXg?e=9QmFBY&download=1#page=10",
+    "note": "The council names Avonmouth RRC. The tracker and the return count different stages or groupings, so use this as destination evidence only for the council’s stream.",
+    "rows": [
+      [
+        "Somerset Council",
+        239,
+        -1,
+        5,
+        "Viridor Waste Management Ltd",
+        "BS110YU",
+        "Incineration with energy recovery",
+        96966180
+      ]
+    ]
+  },
+  "summer156": {
+    "title": "Somerset tracker 2024–25, p. 2",
+    "kind": "Destination only",
+    "url": "https://somersetcc.sharepoint.com/:b:/s/SCCPublic/IQBnAPor5UEFRrYh_xl_9IFDAesINV7IoAYYqNFwKgmJcXg?e=9QmFBY&download=1#page=2",
+    "note": "The tracker lists Mondi Świecie, Poland and a matching quantity. It does not confirm the leg from the previous facility or the exact pin.",
+    "rows": [
+      [
+        "Somerset Council",
+        156,
+        147,
+        0,
+        "Outside UK-EU",
+        "NA",
+        "Exporter - recycling",
+        275,
+        "Suez Recycling And Recovery Uk Ltd",
+        "BS118AQ"
+      ]
+    ]
+  },
+  "summer191": {
+    "title": "Somerset tracker 2024–25, p. 5",
+    "kind": "Destination only",
+    "url": "https://somersetcc.sharepoint.com/:b:/s/SCCPublic/IQBnAPor5UEFRrYh_xl_9IFDAesINV7IoAYYqNFwKgmJcXg?e=9QmFBY&download=1#page=5",
+    "note": "The tracker lists Fiberight, Swansea and a matching quantity. It does not confirm the leg from the previous facility or the exact pin.",
+    "rows": [
+      [
+        "Somerset Council",
+        191,
+        184,
+        0,
+        "Fiberight Limited",
+        "SA54SF",
+        "Reprocessor - recycling",
+        22500,
+        "Biffa G S Environmental Limited",
+        "WS98YH"
+      ]
+    ]
+  },
+  "summer195": {
+    "title": "Somerset tracker 2024–25, p. 5",
+    "kind": "Destination only",
+    "url": "https://somersetcc.sharepoint.com/:b:/s/SCCPublic/IQBnAPor5UEFRrYh_xl_9IFDAesINV7IoAYYqNFwKgmJcXg?e=9QmFBY&download=1#page=5",
+    "note": "The tracker lists Cherry Pipes, Northern Ireland and a matching quantity. It does not confirm the leg from the previous facility or the exact pin.",
+    "rows": [
+      [
+        "Somerset Council",
+        195,
+        184,
+        0,
+        "Cherry Pipes Ltd (Cherry Plastics)",
+        "BT679JD",
+        "Reprocessor - recycling",
+        29410,
+        "Biffa G S Environmental Limited",
+        "WS98YH"
+      ]
+    ]
+  },
+  "summer199": {
+    "title": "Somerset tracker 2024–25, p. 5",
+    "kind": "Destination only",
+    "url": "https://somersetcc.sharepoint.com/:b:/s/SCCPublic/IQBnAPor5UEFRrYh_xl_9IFDAesINV7IoAYYqNFwKgmJcXg?e=9QmFBY&download=1#page=5",
+    "note": "The tracker lists Brightgreen Plastics, West Yorkshire and a matching quantity. It does not confirm the leg from the previous facility or the exact pin.",
+    "rows": [
+      [
+        "Somerset Council",
+        199,
+        184,
+        0,
+        "Brightgreen Plastics Limited",
+        "WF102AL",
+        "Reprocessor - recycling",
+        4400,
+        "Biffa G S Environmental Limited",
+        "WS98YH"
+      ]
+    ]
+  },
+  "summer201": {
+    "title": "Somerset tracker 2024–25, p. 6",
+    "kind": "Destination only",
+    "url": "https://somersetcc.sharepoint.com/:b:/s/SCCPublic/IQBnAPor5UEFRrYh_xl_9IFDAesINV7IoAYYqNFwKgmJcXg?e=9QmFBY&download=1#page=6",
+    "note": "The tracker lists Agri-Cycle, Lincolnshire and a matching quantity. It does not confirm the leg from the previous facility or the exact pin.",
+    "rows": [
+      [
+        "Somerset Council",
+        201,
+        184,
+        0,
+        "Other/Exempt",
+        "LN92AG",
+        "Reprocessor - recycling",
+        3420,
+        "Biffa G S Environmental Limited",
+        "WS98YH"
+      ]
+    ]
+  },
+  "summer203": {
+    "title": "Somerset tracker 2024–25, p. 5",
+    "kind": "Destination only",
+    "url": "https://somersetcc.sharepoint.com/:b:/s/SCCPublic/IQBnAPor5UEFRrYh_xl_9IFDAesINV7IoAYYqNFwKgmJcXg?e=9QmFBY&download=1#page=5",
+    "note": "The tracker lists Vanheede Polymers, Belgium and a matching quantity. It does not confirm the leg from the previous facility or the exact pin.",
+    "rows": [
+      [
+        "Somerset Council",
+        203,
+        184,
+        0,
+        "Outside UK-EU",
+        "NA",
+        "Reprocessor - recycling",
+        10560,
+        "Biffa G S Environmental Limited",
+        "WS98YH"
+      ]
+    ]
+  },
+  "summer339": {
+    "title": "Somerset tracker 2024–25, p. 4",
+    "kind": "Destination only",
+    "url": "https://somersetcc.sharepoint.com/:b:/s/SCCPublic/IQBnAPor5UEFRrYh_xl_9IFDAesINV7IoAYYqNFwKgmJcXg?e=9QmFBY&download=1#page=4",
+    "note": "The tracker lists Speria, Germany and a matching quantity. It does not confirm the leg from the previous facility or the exact pin.",
+    "rows": [
+      [
+        "Somerset Council",
+        339,
+        147,
+        0,
+        "Outside UK-EU",
+        "NA",
+        "Exporter - recycling",
+        978,
+        "Suez Recycling And Recovery Uk Ltd",
+        "BS118AQ"
+      ]
+    ]
+  },
+  "summer345": {
+    "title": "Somerset tracker 2024–25, p. 5",
+    "kind": "Destination only",
+    "url": "https://somersetcc.sharepoint.com/:b:/s/SCCPublic/IQBnAPor5UEFRrYh_xl_9IFDAesINV7IoAYYqNFwKgmJcXg?e=9QmFBY&download=1#page=5",
+    "note": "The tracker lists Wellman Recycling, Netherlands and a matching quantity. It does not confirm the leg from the previous facility or the exact pin.",
+    "rows": [
+      [
+        "Somerset Council",
+        345,
+        184,
+        0,
+        "Outside UK-EU",
+        "NA",
+        "Reprocessor - recycling",
+        5980,
+        "Biffa G S Environmental Limited",
+        "WS98YH"
+      ]
+    ]
+  },
+  "summer422": {
+    "title": "Somerset tracker 2024–25, p. 5",
+    "kind": "Destination only",
+    "url": "https://somersetcc.sharepoint.com/:b:/s/SCCPublic/IQBnAPor5UEFRrYh_xl_9IFDAesINV7IoAYYqNFwKgmJcXg?e=9QmFBY&download=1#page=5",
+    "note": "The tracker lists TR2 Group, Arganda del Rey, Spain and a matching quantity. It does not confirm the leg from the previous facility or the exact pin.",
+    "rows": [
+      [
+        "Somerset Council",
+        422,
+        184,
+        0,
+        "Outside UK-EU",
+        "NA",
+        "Reprocessor - recycling",
+        2140,
+        "Biffa G S Environmental Limited",
+        "WS98YH"
+      ]
+    ]
+  },
+  "summer426": {
+    "title": "Somerset tracker 2024–25, p. 5",
+    "kind": "Destination only",
+    "url": "https://somersetcc.sharepoint.com/:b:/s/SCCPublic/IQBnAPor5UEFRrYh_xl_9IFDAesINV7IoAYYqNFwKgmJcXg?e=9QmFBY&download=1#page=5",
+    "note": "The tracker lists Akpol Recycling, Poland and a matching quantity. It does not confirm the leg from the previous facility or the exact pin.",
+    "rows": [
+      [
+        "Somerset Council",
+        426,
+        184,
+        0,
+        "Outside UK-EU",
+        "NA",
+        "Reprocessor - recycling",
+        6900,
+        "Biffa G S Environmental Limited",
+        "WS98YH"
+      ]
+    ]
+  },
+  "summer428": {
+    "title": "Somerset tracker 2024–25, p. 5",
+    "kind": "Destination only",
+    "url": "https://somersetcc.sharepoint.com/:b:/s/SCCPublic/IQBnAPor5UEFRrYh_xl_9IFDAesINV7IoAYYqNFwKgmJcXg?e=9QmFBY&download=1#page=5",
+    "note": "The tracker lists PEBO, Italy and a matching quantity. It does not confirm the leg from the previous facility or the exact pin.",
+    "rows": [
+      [
+        "Somerset Council",
+        428,
+        184,
+        0,
+        "Outside UK-EU",
+        "NA",
+        "Reprocessor - recycling",
+        7820,
+        "Biffa G S Environmental Limited",
+        "WS98YH"
+      ]
+    ]
+  },
+  "summer430": {
+    "title": "Somerset tracker 2024–25, p. 5",
+    "kind": "Destination only",
+    "url": "https://somersetcc.sharepoint.com/:b:/s/SCCPublic/IQBnAPor5UEFRrYh_xl_9IFDAesINV7IoAYYqNFwKgmJcXg?e=9QmFBY&download=1#page=5",
+    "note": "The tracker lists Steinbeis Polyvert, Austria and a matching quantity. It does not confirm the leg from the previous facility or the exact pin.",
+    "rows": [
+      [
+        "Somerset Council",
+        430,
+        184,
+        0,
+        "Outside UK-EU",
+        "NA",
+        "Reprocessor - recycling",
+        140,
+        "Biffa G S Environmental Limited",
+        "WS98YH"
+      ]
+    ]
+  },
+  "summerregion": {
+    "title": "Somerset tracker 2024–25",
+    "kind": "Context only",
+    "url": "https://somersetcc.sharepoint.com/:b:/s/SCCPublic/IQBnAPor5UEFRrYh_xl_9IFDAesINV7IoAYYqNFwKgmJcXg?e=9QmFBY&download=1",
+    "note": "The published destination and reported quantity are consistent at company or regional level. The exact facility is unresolved.",
+    "rows": [
+      [
+        "Somerset Council",
+        2,
+        -1,
+        1,
+        "Commercial Recycling Ltd",
+        "BA46LX",
+        "Reprocessor - recycling",
+        1876280
+      ],
+      [
+        "Somerset Council",
+        28,
+        -1,
+        1,
+        "Other/Exempt",
+        "TA245BJ",
+        "Reprocessor - recycling",
+        2600
+      ],
+      [
+        "Somerset Council",
+        68,
+        -1,
+        1,
+        "A & A Recycling Services Ltd",
+        "CV77LG",
+        "Reprocessor - recycling",
+        384050
+      ],
+      [
+        "Somerset Council",
+        74,
+        -1,
+        1,
+        "South West Wood Products Limited",
+        "EX198DW",
+        "Reprocessor - recycling",
+        27890
+      ],
+      [
+        "Somerset Council",
+        283,
+        -1,
+        5,
+        "A & A Recycling Services Ltd",
+        "CV77LG",
+        "Other Method",
+        1044890
+      ],
+      [
+        "Somerset Council",
+        286,
+        -1,
+        5,
+        "South West Wood Products Limited",
+        "EX198DW",
+        "Other Method",
+        31810
+      ],
+      [
+        "Somerset Council",
+        305,
+        -1,
+        1,
+        "Glass Recycling ( U K) Ltd",
+        "S713HX",
+        "Reprocessor - recycling",
+        1529660
+      ],
+      [
+        "Somerset Council",
+        307,
+        -1,
+        1,
+        "John Mould, Jay Thomas Mould & Jodie Samantha Mould",
+        "RG303XA",
+        "Reprocessor - recycling",
+        14940
+      ],
+      [
+        "Somerset Council",
+        317,
+        -1,
+        1,
+        "Wessex Associated Industries Limited",
+        "TA64TN",
+        "Reprocessor - recycling",
+        57260
+      ],
+      [
+        "Somerset Council",
+        374,
+        -1,
+        5,
+        "John Mould, Jay Thomas Mould & Jodie Samantha Mould",
+        "RG303XA",
+        "Other Method",
+        15780
+      ],
+      [
+        "Somerset Council",
+        377,
+        -1,
+        5,
+        "Stobart Biomass Products Limited",
+        "WA88UF",
+        "Other Method",
+        280020
+      ],
+      [
+        "Somerset Council",
+        392,
+        -1,
+        1,
+        "Beatson Clark Ltd",
+        "S601TZ",
+        "Reprocessor - recycling",
+        578520
+      ],
+      [
+        "Somerset Council",
+        394,
+        -1,
+        1,
+        "Cleansing Services Group Limited",
+        "SO302GD",
+        "Reprocessor - recycling",
+        3380
+      ],
+      [
+        "Somerset Council",
+        447,
+        -1,
+        1,
+        "Other/Exempt",
+        "MK113HD",
+        "Reprocessor - recycling",
+        340
+      ],
+      [
+        "Somerset Council",
+        451,
+        -1,
+        1,
+        "J & A Young (Leicester) Ltd",
+        "B661AS",
+        "Reprocessor - recycling",
+        23960
+      ],
+      [
+        "Somerset Council",
+        453,
+        -1,
+        1,
+        "Johnson Metals Ltd",
+        "TA65LZ",
+        "Reprocessor - recycling",
+        1860
+      ]
+    ]
+  },
+  "env": {
+    "title": "Severn Waste Services · EnviroSort",
+    "kind": "Operator",
+    "url": "https://severnwaste.com/envirosort/",
+    "note": "Severn describes receiving mixed dry recycling from all councils in Herefordshire and Worcestershire at EnviroSort.",
+    "rows": [
+      [
+        "Bromsgrove District Council",
+        16,
+        -1,
+        0,
+        "Envirosort",
+        "WR52PU",
+        "Materials recovery facility",
+        9787462
+      ],
+      [
+        "Herefordshire Council",
+        46,
+        -1,
+        0,
+        "Envirosort",
+        "WR52PU",
+        "Materials recovery facility",
+        18742900
+      ],
+      [
+        "Malvern Hills District Council",
+        16,
+        -1,
+        0,
+        "Envirosort",
+        "WR52PU",
+        "Materials recovery facility",
+        8011111
+      ],
+      [
+        "Redditch Borough Council",
+        8,
+        -1,
+        0,
+        "Envirosort",
+        "WR52PU",
+        "Materials recovery facility",
+        7920671
+      ],
+      [
+        "Worcester City Council",
+        23,
+        -1,
+        0,
+        "Envirosort",
+        "WR52PU",
+        "Materials recovery facility",
+        10120890
+      ],
+      [
+        "Worcestershire County Council",
+        54,
+        -1,
+        0,
+        "Envirosort",
+        "WR52PU",
+        "Materials recovery facility",
+        1049810
+      ],
+      [
+        "Wychavon District Council",
+        24,
+        -1,
+        0,
+        "Envirosort",
+        "WR52PU",
+        "Materials recovery facility",
+        14131960
+      ],
+      [
+        "Wyre Forest District Council",
+        4,
+        -1,
+        0,
+        "Envirosort",
+        "WR52PU",
+        "Materials recovery facility",
+        9619255
+      ]
+    ]
+  },
+  "sher": {
+    "title": "Sherbourne Recycling · About",
+    "kind": "Operator",
+    "url": "https://www.sherbournerecycling.co.uk/about",
+    "note": "The Coventry facility sorts dry mixed recycling for its eight founding partners. The linked authority is a named partner.",
+    "rows": [
+      [
+        "Coventry City Council",
+        42,
+        -1,
+        0,
+        "Sherbourne Recycling Limited",
+        "CV34AR",
+        "Materials recovery facility",
+        24142240
+      ],
+      [
+        "Nuneaton and Bedworth Borough Council",
+        18,
+        -1,
+        0,
+        "Sherbourne Recycling Limited",
+        "CV34AR",
+        "Materials recovery facility",
+        8751740
+      ],
+      [
+        "Solihull MBC",
+        62,
+        -1,
+        0,
+        "Sherbourne Recycling Limited",
+        "CV34AR",
+        "Materials recovery facility",
+        16393282
+      ],
+      [
+        "Stratford-on-Avon District Council",
+        2,
+        -1,
+        0,
+        "Sherbourne Recycling Limited",
+        "CV34AR",
+        "Materials recovery facility",
+        13821180
+      ],
+      [
+        "Walsall MBC",
+        26,
+        -1,
+        0,
+        "Sherbourne Recycling Limited",
+        "CV34AR",
+        "Materials recovery facility",
+        19503238
+      ],
+      [
+        "Warwick District Council",
+        4,
+        -1,
+        0,
+        "Sherbourne Recycling Limited",
+        "CV34AR",
+        "Materials recovery facility",
+        12021410
+      ]
+    ]
+  },
+  "sh3": {
+    "title": "Warwick District · partners",
+    "kind": "Context only",
+    "url": "https://www.warwickdc.gov.uk/news/article/597/contracts_signed_to_create_world-leading_coventry_recycling_facility",
+    "note": "Warwick lists the founding councils. Ownership on its own cannot establish a waste movement.",
+    "rows": [
+      [
+        "Coventry City Council",
+        42,
+        -1,
+        0,
+        "Sherbourne Recycling Limited",
+        "CV34AR",
+        "Materials recovery facility",
+        24142240
+      ],
+      [
+        "Nuneaton and Bedworth Borough Council",
+        18,
+        -1,
+        0,
+        "Sherbourne Recycling Limited",
+        "CV34AR",
+        "Materials recovery facility",
+        8751740
+      ],
+      [
+        "Solihull MBC",
+        62,
+        -1,
+        0,
+        "Sherbourne Recycling Limited",
+        "CV34AR",
+        "Materials recovery facility",
+        16393282
+      ],
+      [
+        "Stratford-on-Avon District Council",
+        2,
+        -1,
+        0,
+        "Sherbourne Recycling Limited",
+        "CV34AR",
+        "Materials recovery facility",
+        13821180
+      ],
+      [
+        "Walsall MBC",
+        26,
+        -1,
+        0,
+        "Sherbourne Recycling Limited",
+        "CV34AR",
+        "Materials recovery facility",
+        19503238
+      ],
+      [
+        "Warwick District Council",
+        4,
+        -1,
+        0,
+        "Sherbourne Recycling Limited",
+        "CV34AR",
+        "Materials recovery facility",
+        12021410
+      ]
+    ]
+  },
+  "suez": {
+    "title": "SUEZ · South Tyne and Wear, 2024",
+    "kind": "Operator",
+    "url": "https://www.suez.co.uk/en-gb/news/press-releases/241028-10-years-of-sustainable-waste-management-in--south-tyne-and-wear",
+    "note": "SUEZ describes residual waste from the three partners moving via transfer stations to its Teesside energy plant. This line can span multiple trips.",
+    "rows": [
+      [
+        "Gateshead MBC",
+        111,
+        -1,
+        5,
+        "SUEZ Recycling and Recovery UK Ltd",
+        "TS231PY",
+        "Incineration with energy recovery",
+        58833035
+      ],
+      [
+        "South Tyneside MBC",
+        78,
+        -1,
+        5,
+        "SUEZ Recycling and Recovery UK Ltd",
+        "TS231PY",
+        "Incineration with energy recovery",
+        46213754
+      ],
+      [
+        "Sunderland City Council",
+        131,
+        -1,
+        5,
+        "SUEZ Recycling and Recovery UK Ltd",
+        "TS231PY",
+        "Incineration with energy recovery",
+        83031920
+      ]
+    ]
+  },
+  "glas": {
+    "title": "Gloucestershire Energy from Waste · FAQ",
+    "kind": "Operator",
+    "url": "https://gloucestershireefw.co.uk/faqs",
+    "note": "The operator identifies the county’s residual waste as feedstock at Javelin Park.",
+    "rows": [
+      [
+        "Gloucestershire County Council",
+        78,
+        -1,
+        5,
+        "Urbaser Environmental Limited",
+        "GL103ET",
+        "Incineration with energy recovery",
+        133553080
+      ]
+    ]
+  },
+  "nott": {
+    "title": "Veolia Nottinghamshire · recycling",
+    "kind": "Operator",
+    "url": "https://www.nottinghamshire.veolia.co.uk/where-does-nottinghamshires-recycling-go",
+    "note": "Veolia describes sorting Nottinghamshire recycling at Forest Town, Mansfield. The county confirms the seven districts covered.",
+    "rows": [
+      [
+        "Ashfield District Council",
+        2,
+        -1,
+        0,
+        "Veolia E S Nottinghamshire Ltd",
+        "NG190FL",
+        "Materials recovery facility",
+        7506740
+      ],
+      [
+        "Bassetlaw District Council",
+        8,
+        -1,
+        0,
+        "Veolia E S Nottinghamshire Limited",
+        "NG190FL",
+        "Materials recovery facility",
+        6289840
+      ],
+      [
+        "Broxtowe Borough Council",
+        8,
+        -1,
+        0,
+        "Veolia E S Nottinghamshire Ltd",
+        "NG190FL",
+        "Materials recovery facility",
+        6430220
+      ],
+      [
+        "Gedling Borough Council",
+        6,
+        -1,
+        0,
+        "Veolia E S Nottinghamshire Ltd",
+        "NG190FL",
+        "Materials recovery facility",
+        6785540
+      ],
+      [
+        "Mansfield District Council",
+        8,
+        -1,
+        0,
+        "Veolia E S Nottinghamshire Limited",
+        "NG190FL",
+        "Materials recovery facility",
+        6478900
+      ],
+      [
+        "Newark and Sherwood District Council",
+        10,
+        -1,
+        0,
+        "Veolia E S Nottinghamshire Limited",
+        "NG190FL",
+        "Materials recovery facility",
+        7071120
+      ],
+      [
+        "Rushcliffe Borough Council",
+        18,
+        -1,
+        0,
+        "Veolia E S Nottinghamshire Ltd",
+        "NG190FL",
+        "Materials recovery facility",
+        6783070
+      ]
+    ]
+  },
+  "a5": {
+    "title": "Nottinghamshire County · bin collections",
+    "kind": "Regional service",
+    "url": "https://www.nottinghamshire.gov.uk/waste-and-recycling/waste-collection/bin-bulky-waste-collections",
+    "note": "The county states that kerbside recycling from all seven districts goes to Mansfield.",
+    "rows": [
+      [
+        "Ashfield District Council",
+        2,
+        -1,
+        0,
+        "Veolia E S Nottinghamshire Ltd",
+        "NG190FL",
+        "Materials recovery facility",
+        7506740
+      ],
+      [
+        "Bassetlaw District Council",
+        8,
+        -1,
+        0,
+        "Veolia E S Nottinghamshire Limited",
+        "NG190FL",
+        "Materials recovery facility",
+        6289840
+      ],
+      [
+        "Broxtowe Borough Council",
+        8,
+        -1,
+        0,
+        "Veolia E S Nottinghamshire Ltd",
+        "NG190FL",
+        "Materials recovery facility",
+        6430220
+      ],
+      [
+        "Gedling Borough Council",
+        6,
+        -1,
+        0,
+        "Veolia E S Nottinghamshire Ltd",
+        "NG190FL",
+        "Materials recovery facility",
+        6785540
+      ],
+      [
+        "Mansfield District Council",
+        8,
+        -1,
+        0,
+        "Veolia E S Nottinghamshire Limited",
+        "NG190FL",
+        "Materials recovery facility",
+        6478900
+      ],
+      [
+        "Newark and Sherwood District Council",
+        10,
+        -1,
+        0,
+        "Veolia E S Nottinghamshire Limited",
+        "NG190FL",
+        "Materials recovery facility",
+        7071120
+      ],
+      [
+        "Rushcliffe Borough Council",
+        18,
+        -1,
+        0,
+        "Veolia E S Nottinghamshire Ltd",
+        "NG190FL",
+        "Materials recovery facility",
+        6783070
+      ]
+    ]
+  },
+  "a5heat": {
+    "title": "Nottinghamshire County · bin collections",
+    "kind": "Council",
+    "url": "https://www.nottinghamshire.gov.uk/waste-and-recycling/waste-collection/bin-bulky-waste-collections",
+    "note": "The county describes residual waste routes to Eastcroft and Sheffield, including intermediate transfers.",
+    "rows": [
+      [
+        "Nottinghamshire County Council",
+        67,
+        -1,
+        5,
+        "FCC Environment formerly WasteNotts (Reclamation) Ltd",
+        "NG23JH",
+        "Incineration with energy recovery",
+        72277480
+      ],
+      [
+        "Nottinghamshire County Council",
+        75,
+        -1,
+        5,
+        "Veolia ES Sheffield Limited",
+        "S47YX",
+        "Incineration with energy recovery",
+        59275110
+      ]
+    ]
+  },
+  "ford": {
+    "title": "West Sussex · mixed recycling",
+    "kind": "Regional service",
+    "url": "https://www.westsussex.gov.uk/land-waste-and-housing/waste-and-recycling/recycling-and-waste-prevention/what-happens-to-your-waste/mixed-recycling/",
+    "note": "West Sussex describes household mixed recycling from its districts going to the Ford sorting facility.",
+    "rows": [
+      [
+        "Adur District Council",
+        17,
+        -1,
+        0,
+        "Syracuse Waste Ltd",
+        "BN180FL",
+        "Materials recovery facility",
+        5296360
+      ],
+      [
+        "Arun District Council",
+        9,
+        -1,
+        0,
+        "Syracuse Waste Ltd",
+        "BN180FL",
+        "Materials recovery facility",
+        14106050
+      ],
+      [
+        "Chichester District Council",
+        28,
+        -1,
+        0,
+        "Syracuse Waste Ltd",
+        "BN180FL",
+        "Materials recovery facility",
+        13401470
+      ],
+      [
+        "Crawley Borough Council",
+        12,
+        -1,
+        0,
+        "Syracuse Waste Ltd",
+        "BN180FL",
+        "Materials recovery facility",
+        7759260
+      ],
+      [
+        "Horsham District Council",
+        44,
+        -1,
+        0,
+        "Syracuse Waste Ltd",
+        "BN180FL",
+        "Materials recovery facility",
+        13983560
+      ],
+      [
+        "Mid Sussex District Council",
+        17,
+        -1,
+        0,
+        "Syracuse Waste Ltd",
+        "BN180FL",
+        "Materials recovery facility",
+        13134390
+      ],
+      [
+        "Worthing Borough Council",
+        17,
+        -1,
+        0,
+        "Syracuse Waste Ltd",
+        "BN180FL",
+        "Materials recovery facility",
+        10044040
+      ]
+    ]
+  },
+  "norse": {
+    "title": "Norfolk Recycles · waste guide, p. 3",
+    "kind": "Regional service",
+    "url": "https://www.norfolkrecycles.com/wp-content/uploads/2020/10/Waste-and-Recycling-in-Norfolk.pdf#page=3",
+    "note": "The partnership guide identifies Costessey as the sorting destination for Norfolk kerbside recycling. This guide predates the annual return.",
+    "rows": [
+      [
+        "Breckland Council",
+        9,
+        -1,
+        0,
+        "Norfolk Environmental Waste Services Ltd",
+        "NR50TL",
+        "Materials recovery facility",
+        12645850
+      ],
+      [
+        "Broadland District Council",
+        4,
+        -1,
+        0,
+        "Norfolk Environmental Waste Services Ltd",
+        "NR50TL",
+        "Materials recovery facility",
+        11723780
+      ],
+      [
+        "Great Yarmouth Borough Council",
+        12,
+        -1,
+        0,
+        "Norfolk Environmental Waste Services Ltd",
+        "NR50TL",
+        "Materials recovery facility",
+        8134650
+      ],
+      [
+        "Kings Lynn and West Norfolk Borough Council",
+        8,
+        -1,
+        0,
+        "Norfolk Environmental Waste Services Ltd",
+        "NR50TL",
+        "Materials recovery facility",
+        14081840
+      ],
+      [
+        "North Norfolk District Council",
+        4,
+        -1,
+        0,
+        "Norfolk Environmental Waste Services Ltd",
+        "NR50TL",
+        "Materials recovery facility",
+        10470680
+      ],
+      [
+        "Norwich City Council",
+        4,
+        -1,
+        0,
+        "Norfolk Environmental Waste Services Ltd",
+        "NR50TL",
+        "Materials recovery facility",
+        10447940
+      ],
+      [
+        "South Norfolk Council",
+        9,
+        -1,
+        0,
+        "Norfolk Environmental Waste Services Ltd",
+        "NR50TL",
+        "Materials recovery facility",
+        12634320
+      ]
+    ]
+  },
+  "suf": {
+    "title": "Suffolk Recycling · blue bins",
+    "kind": "Regional service",
+    "url": "https://www.suffolkrecycling.org.uk/recycling-composting/where-recycling-goes",
+    "note": "Suffolk describes blue-bin recycling going to the Biffa sorting facility at Great Blakenham.",
+    "rows": [
+      [
+        "East Suffolk Council",
+        20,
+        -1,
+        0,
+        "•\tSyracuse Waste Ltd",
+        "IP60NW",
+        "Materials recovery facility",
+        15559550
+      ],
+      [
+        "Ipswich Borough Council",
+        17,
+        -1,
+        0,
+        "•\tSyracuse Waste Ltd",
+        "IP60NW",
+        "Materials recovery facility",
+        7774080
+      ],
+      [
+        "Mid Suffolk and Babergh District Council",
+        8,
+        -1,
+        0,
+        "•\tSyracuse Waste Ltd",
+        "IP60NW",
+        "Materials recovery facility",
+        12569640
+      ],
+      [
+        "West Suffolk Council",
+        10,
+        -1,
+        0,
+        "•\tSyracuse Waste Ltd",
+        "IP60NW",
+        "Materials recovery facility",
+        10762550
+      ]
+    ]
+  },
+  "edm": {
+    "title": "North London Waste Authority · recycling",
+    "kind": "Regional service",
+    "url": "https://www.nlwa.gov.uk/article/where-does-my-recycling-go",
+    "note": "The authority identifies Biffa Edmonton as the sorting facility for the north London household recycling service.",
+    "rows": [
+      [
+        "Barnet LB",
+        61,
+        -1,
+        0,
+        "Biffa G S Environmental Limited",
+        "N90BD",
+        "Materials recovery facility",
+        24986520
+      ],
+      [
+        "Camden LB",
+        63,
+        -1,
+        0,
+        "Biffa G S Environmental Limited",
+        "N90BD",
+        "Materials recovery facility",
+        15896630
+      ],
+      [
+        "Enfield LB",
+        69,
+        -1,
+        0,
+        "Biffa G S Environmental Limited",
+        "N90BD",
+        "Materials recovery facility",
+        18126070
+      ],
+      [
+        "Hackney LB",
+        71,
+        -1,
+        0,
+        "Biffa G S Environmental Limited",
+        "N90BD",
+        "Materials recovery facility",
+        16819300
+      ],
+      [
+        "Waltham Forest LB",
+        65,
+        -1,
+        0,
+        "Biffa G S Environmental Limited",
+        "N90BD",
+        "Materials recovery facility",
+        18085770
+      ]
+    ]
+  },
+  "london": {
+    "title": "North London Waste Authority · rubbish",
+    "kind": "Council",
+    "url": "https://www.nlwa.gov.uk/where-your-waste-goes/what-happens-north-londons-rubbish",
+    "note": "The authority describes energy recovery from residual waste at the Edmonton EcoPark. This does not confirm separate sorting activities there.",
+    "rows": [
+      [
+        "North London Waste Authority",
+        0,
+        -1,
+        5,
+        "London Waste Ltd",
+        "N183AG",
+        "Incineration with energy recovery",
+        499329070
+      ]
+    ]
+  },
+  "a1R": {
+    "title": "North Yorkshire · Allerton",
+    "kind": "Regional service",
+    "url": "https://www.northyorks.gov.uk/bins-recycling-and-waste/allerton-waste-recovery-park",
+    "note": "The council describes Allerton Waste Recovery Park treating residual waste for York and North Yorkshire. The source supports the site, not a split between processes.",
+    "rows": [
+      [
+        "York City Council",
+        243,
+        -1,
+        5,
+        "AmeyCespa Limited",
+        "HG50SD",
+        "Incineration with energy recovery",
+        7643280
+      ],
+      [
+        "York City Council",
+        263,
+        -1,
+        5,
+        "AmeyCespa Limited",
+        "HG50SD",
+        "Mechanical Biological treatment",
+        11780200
+      ],
+      [
+        "York City Council",
+        446,
+        -1,
+        5,
+        "Thalia AWRP ODC LTD",
+        "HG50SD",
+        "Incineration with energy recovery",
+        7443320
+      ],
+      [
+        "York City Council",
+        459,
+        -1,
+        5,
+        "Thalia AWRP ODC LTD",
+        "HG50SD",
+        "Mechanical Biological treatment",
+        10440580
+      ]
+    ]
+  },
+  "a1C": {
+    "title": "North Yorkshire · Allerton",
+    "kind": "Council",
+    "url": "https://www.northyorks.gov.uk/bins-recycling-and-waste/allerton-waste-recovery-park",
+    "note": "The council describes Allerton Waste Recovery Park treating residual waste for York and North Yorkshire. The source supports the site, not a split between processes.",
+    "rows": [
+      [
+        "North Yorkshire Council",
+        263,
+        -1,
+        5,
+        "AmeyCespa Limited",
+        "HG50SD",
+        "Incineration with energy recovery",
+        23857340
+      ],
+      [
+        "North Yorkshire Council",
+        289,
+        -1,
+        5,
+        "AmeyCespa Limited",
+        "HG50SD",
+        "Mechanical Biological treatment",
+        46795480
+      ],
+      [
+        "North Yorkshire Council",
+        790,
+        -1,
+        5,
+        "Thalia AWRP ODC LTD",
+        "HG50SD",
+        "Incineration with energy recovery",
+        22529190
+      ],
+      [
+        "North Yorkshire Council",
+        803,
+        -1,
+        5,
+        "Thalia AWRP ODC LTD",
+        "HG50SD",
+        "Mechanical Biological treatment",
+        42611270
+      ]
+    ]
+  },
+  "glc": {
+    "title": "Gloucestershire food waste guide, 2024",
+    "kind": "Regional service",
+    "url": "https://tewkesbury.gov.uk/wp-content/uploads/2024/04/FINAL_Leaflet-8P-GCC-Food-Waste-Leaflet-Jan-2024.pdf#page=4",
+    "note": "The county guide identifies Stoke Orchard as the digestion site for household food waste from across Gloucestershire.",
+    "rows": [
+      [
+        "Cheltenham Borough Council",
+        49,
+        -1,
+        2,
+        "Andgestion Ltd.",
+        "GL527DG",
+        "Anaerobic or Aerobic Digestion Segregated",
+        3365080
+      ],
+      [
+        "Cotswold District Council",
+        40,
+        -1,
+        2,
+        "Andgestion Ltd.",
+        "GL527DG",
+        "Anaerobic or Aerobic Digestion Segregated",
+        2949500
+      ],
+      [
+        "Forest of Dean District Council",
+        29,
+        -1,
+        2,
+        "Andgestion Ltd.",
+        "GL527DG",
+        "Anaerobic or Aerobic Digestion Segregated",
+        2429960
+      ],
+      [
+        "Gloucester City Council",
+        26,
+        -1,
+        2,
+        "Andgestion Ltd.",
+        "GL527DG",
+        "Anaerobic or Aerobic Digestion Segregated",
+        3417520
+      ],
+      [
+        "Stroud District Council",
+        100,
+        -1,
+        2,
+        "Andgestion Ltd.",
+        "GL527DG",
+        "Anaerobic or Aerobic Digestion Segregated",
+        5243680
+      ],
+      [
+        "Tewkesbury Borough Council",
+        36,
+        -1,
+        2,
+        "Andgestion Ltd.",
+        "GL527DG",
+        "Anaerobic or Aerobic Digestion Segregated",
+        3053980
+      ]
+    ]
+  },
+  "cress": {
+    "title": "Cheltenham · recycling destinations",
+    "kind": "Council",
+    "url": "https://cheltenham.gov.uk/bins-and-recycling/what-to-put-in-your-bin/green-box-and-blue-bag-recycling/what-happens-to-your-recycling/",
+    "note": "Cheltenham also identifies the local digestion site for food waste.",
+    "rows": [
+      [
+        "Cheltenham Borough Council",
+        49,
+        -1,
+        2,
+        "Andgestion Ltd.",
+        "GL527DG",
+        "Anaerobic or Aerobic Digestion Segregated",
+        3365080
+      ]
+    ]
+  },
+  "blaise": {
+    "title": "Kent waste needs assessment, 2022, p. 13",
+    "kind": "Regional service",
+    "url": "https://www.kent.gov.uk/__data/assets/pdf_file/0020/206930/Kent-WNA-2022-Management-Requirements-for-LACW-in-Kent.pdf#page=13",
+    "note": "Tables 4–5 identify the contracted Blaise Farm food waste route, excluding Sevenoaks and Dartford. Contract evidence cannot confirm each delivery or the particular treatment line.",
+    "rows": [
+      [
+        "Ashford Borough Council",
+        9,
+        -1,
+        2,
+        "New Earth Solutions ( Kent ) Ltd",
+        "ME194PN",
+        "Anaerobic or Aerobic Digestion Segregated",
+        4050920
+      ],
+      [
+        "Dover District Council",
+        24,
+        -1,
+        2,
+        "New Earth Solutions ( Kent ) Ltd",
+        "ME194PN",
+        "In vessel composting",
+        3346640
+      ],
+      [
+        "Folkestone and Hythe District Council",
+        24,
+        -1,
+        2,
+        "New Earth Solutions ( Kent ) Ltd",
+        "ME194PN",
+        "In vessel composting",
+        2792160
+      ],
+      [
+        "Gravesham Borough Council",
+        24,
+        -1,
+        2,
+        "New Earth Solutions ( Kent ) Ltd",
+        "ME194PN",
+        "In vessel composting",
+        2625800
+      ],
+      [
+        "Maidstone Borough Council",
+        17,
+        -1,
+        2,
+        "BioConstruct NewEnergy Limited",
+        "ME194PN",
+        "Anaerobic or Aerobic Digestion Segregated",
+        993340
+      ],
+      [
+        "Maidstone Borough Council",
+        35,
+        -1,
+        2,
+        "New Earth Solutions ( Kent ) Ltd",
+        "ME194PN",
+        "In vessel composting",
+        2554180
+      ],
+      [
+        "Swale Borough Council",
+        11,
+        -1,
+        2,
+        "BioConstruct NewEnergy Limited",
+        "ME194PN",
+        "Anaerobic or Aerobic Digestion Segregated",
+        2663400
+      ],
+      [
+        "Thanet District Council",
+        24,
+        -1,
+        2,
+        "BioConstruct NewEnergy Limited",
+        "ME194PN",
+        "Anaerobic or Aerobic Digestion Segregated",
+        1848800
+      ],
+      [
+        "Tonbridge and Malling Borough Council",
+        34,
+        -1,
+        2,
+        "BioConstruct NewEnergy Limited",
+        "ME194PN",
+        "Anaerobic or Aerobic Digestion Segregated",
+        3310630
+      ],
+      [
+        "Tunbridge Wells Borough Council",
+        17,
+        -1,
+        2,
+        "New Earth Solutions ( Kent ) Ltd",
+        "ME194PN",
+        "Anaerobic or Aerobic Digestion Segregated",
+        2914330
+      ]
+    ]
+  },
+  "blaisegarden": {
+    "title": "Kent waste needs assessment, 2022, p. 13",
+    "kind": "Context only",
+    "url": "https://www.kent.gov.uk/__data/assets/pdf_file/0020/206930/Kent-WNA-2022-Management-Requirements-for-LACW-in-Kent.pdf#page=13",
+    "note": "The green waste table includes an extension option in 2024. The table alone cannot establish continued use throughout this year.",
+    "rows": [
+      [
+        "Ashford Borough Council",
+        11,
+        -1,
+        3,
+        "New Earth Solutions ( Kent ) Ltd",
+        "ME194PN",
+        "Windrow or other composting",
+        7255340
+      ],
+      [
+        "Dartford Borough Council",
+        17,
+        -1,
+        3,
+        "New Earth Solutions ( Kent ) Ltd",
+        "ME194PN",
+        "Windrow or other composting",
+        147310
+      ],
+      [
+        "Gravesham Borough Council",
+        26,
+        -1,
+        3,
+        "New Earth Solutions ( Kent ) Ltd",
+        "ME194PN",
+        "In vessel composting",
+        3915170
+      ],
+      [
+        "Maidstone Borough Council",
+        19,
+        -1,
+        3,
+        "New Earth Solutions ( Kent ) Ltd",
+        "ME194PN",
+        "In vessel composting",
+        10648180
+      ],
+      [
+        "Swale Borough Council",
+        13,
+        -1,
+        3,
+        "New Earth Solutions ( Kent ) Ltd",
+        "ME194PN",
+        "In vessel composting",
+        6527480
+      ],
+      [
+        "Tonbridge and Malling Borough Council",
+        36,
+        -1,
+        3,
+        "New Earth Solutions ( Kent ) Ltd",
+        "ME194PN",
+        "In vessel composting",
+        9851300
+      ],
+      [
+        "Tunbridge Wells Borough Council",
+        19,
+        -1,
+        3,
+        "New Earth Solutions ( Kent ) Ltd",
+        "ME194PN",
+        "In vessel composting",
+        7266220
+      ]
+    ]
+  },
+  "ke": {
+    "title": "Kent County · waste destinations",
+    "kind": "Council",
+    "url": "https://www.kent.gov.uk/environment-waste-and-planning/rubbish-and-recycling/where-our-waste-and-recycling-goes",
+    "note": "The county identifies Allington as an energy recovery destination for residual waste.",
+    "rows": [
+      [
+        "Kent County Council",
+        91,
+        -1,
+        5,
+        "Kent Enviropower Ltd",
+        "ME160LE",
+        "Incineration with energy recovery",
+        315569570
+      ]
+    ]
+  },
+  "sur2district": {
+    "title": "SUEZ Surrey · energy recovery",
+    "kind": "Context only",
+    "url": "https://suezsurrey.co.uk/what-we-do/energy-recovery/",
+    "note": "SUEZ confirms the plant receives Surrey food waste. That description does not specify this district.",
+    "rows": [
+      [
+        "Elmbridge Borough Council",
+        59,
+        -1,
+        2,
+        "Sita Surrey Ltd",
+        "TW178QA",
+        "Anaerobic or Aerobic Digestion Segregated",
+        4082524
+      ],
+      [
+        "Epsom and Ewell Borough Council",
+        28,
+        -1,
+        2,
+        "Sita Surrey Ltd",
+        "TW178QA",
+        "Anaerobic or Aerobic Digestion Segregated",
+        2385960
+      ],
+      [
+        "Guildford Borough Council",
+        60,
+        -1,
+        2,
+        "Sita Surrey Ltd",
+        "TW178QA",
+        "Anaerobic or Aerobic Digestion Segregated",
+        2518220
+      ],
+      [
+        "Mole Valley District Council",
+        57,
+        -1,
+        2,
+        "Sita Surrey Ltd",
+        "TW178QA",
+        "Anaerobic or Aerobic Digestion Segregated",
+        1523045
+      ],
+      [
+        "Reigate and Banstead Borough Council",
+        110,
+        -1,
+        2,
+        "Sita Surrey Ltd",
+        "TW178QA",
+        "Anaerobic or Aerobic Digestion Segregated",
+        2132000
+      ],
+      [
+        "Spelthorne Borough Council",
+        45,
+        -1,
+        2,
+        "Sita Surrey Ltd",
+        "TW178QA",
+        "Anaerobic or Aerobic Digestion Segregated",
+        2814480
+      ],
+      [
+        "Surrey Heath Borough Council",
+        89,
+        -1,
+        2,
+        "Sita Surrey Ltd",
+        "TW178QA",
+        "Anaerobic or Aerobic Digestion Segregated",
+        3351961
+      ],
+      [
+        "Tandridge District Council",
+        65,
+        -1,
+        2,
+        "Sita Surrey Ltd",
+        "TW178QA",
+        "Anaerobic or Aerobic Digestion Segregated",
+        1346300
+      ],
+      [
+        "Waverley Borough Council",
+        111,
+        -1,
+        2,
+        "Sita Surrey Ltd",
+        "TW178QA",
+        "Anaerobic or Aerobic Digestion Segregated",
+        192000
+      ],
+      [
+        "Woking Borough Council",
+        63,
+        -1,
+        2,
+        "Sita Surrey Ltd",
+        "TW178QA",
+        "Anaerobic or Aerobic Digestion Segregated",
+        2213535
+      ]
+    ]
+  },
+  "sc": {
+    "title": "Reigate & Banstead · food recycling",
+    "kind": "Council",
+    "url": "https://www.reigate-banstead.gov.uk/info/20062/recycling_and_waste/418/what_happens_to_your_recycling/2",
+    "note": "The borough names the Shepperton Eco Park for food waste.",
+    "rows": [
+      [
+        "Reigate and Banstead Borough Council",
+        110,
+        -1,
+        2,
+        "Sita Surrey Ltd",
+        "TW178QA",
+        "Anaerobic or Aerobic Digestion Segregated",
+        2132000
+      ]
+    ]
+  },
+  "h3": {
+    "title": "Hart District · recycling",
+    "kind": "Council",
+    "url": "https://www.hart.gov.uk/sites/default/files/2024-06/Hart-News-Summer-2024-accessible.pdf#page=6",
+    "note": "The council describes sorting its collected recyclables at Alton.",
+    "rows": [
+      [
+        "Hart District Council",
+        27,
+        -1,
+        0,
+        "Veolia E S Hampshire Ltd",
+        "GU344JD",
+        "Materials recovery facility",
+        5762010
+      ]
+    ]
+  },
+  "h8": {
+    "title": "Havant · recycling",
+    "kind": "Council",
+    "url": "https://www.havant.gov.uk/bin-collections/recycling/recycling-overview",
+    "note": "The council describes sorting its collected recyclables at Portsmouth.",
+    "rows": [
+      [
+        "Havant Borough Council",
+        13,
+        -1,
+        0,
+        "Veolia E S Hampshire Ltd",
+        "PO35QH",
+        "Materials recovery facility",
+        7194880
+      ]
+    ]
+  },
+  "her2": {
+    "title": "Watford · recycling",
+    "kind": "Council",
+    "url": "https://www.watford.gov.uk/reduce-waste/happens-recycling",
+    "note": "The council describes sorting its collected recyclables at Pearce in St Albans.",
+    "rows": [
+      [
+        "Watford Borough Council",
+        38,
+        -1,
+        0,
+        "Pearce Recycling Company Ltd",
+        "AL40JY",
+        "Materials recovery facility",
+        8497500
+      ]
+    ]
+  },
+  "lanc4": {
+    "title": "Chorley · recycling",
+    "kind": "Council",
+    "url": "https://chorley.gov.uk/recycling-waste/happens-waste-recycling",
+    "note": "The council describes sorting its collected recyclables at Leyland.",
+    "rows": [
+      [
+        "Chorley Borough Council",
+        8,
+        -1,
+        0,
+        "Global Renewables Lancashire Operations Ltd",
+        "PR266TS",
+        "Materials recovery facility",
+        6958680
+      ]
+    ]
+  },
+  "gg_1": {
+    "title": "Bury · recycling",
+    "kind": "Council",
+    "url": "https://www.bury.gov.uk/waste-and-recycling/bins-information/blue-bin",
+    "note": "The council describes sorting its collected recyclables at Longley Lane in Manchester.",
+    "rows": [
+      [
+        "Bury MBC",
+        3,
+        -1,
+        0,
+        "SUEZ Recycling and Recovery UK Ltd",
+        "M224RQ",
+        "Materials recovery facility",
+        8850430
+      ]
+    ]
+  },
+  "gg_2": {
+    "title": "Bolton · recycling",
+    "kind": "Council",
+    "url": "https://www.bolton.gov.uk/downloads/file/6307/burgundy-bin-recycling-update",
+    "note": "The council describes sorting its collected recyclables at Longley Lane in Manchester.",
+    "rows": [
+      [
+        "Bolton MBC",
+        14,
+        -1,
+        0,
+        "SUEZ Recycling and Recovery UK Ltd",
+        "M224RQ",
+        "Materials recovery facility",
+        12995110
+      ]
+    ]
+  },
+  "hea": {
+    "title": "Hampshire · waste destinations",
+    "kind": "Council",
+    "url": "https://www.hants.gov.uk/wasteandrecycling/what-happens-to-your-waste",
+    "note": "Hampshire lists three energy recovery plants for residual waste, at Marchwood, Chineham and Portsmouth.",
+    "rows": [
+      [
+        "Hampshire County Council",
+        117,
+        -1,
+        5,
+        "Veolia ES Hampshire Ltd",
+        "RG248LL",
+        "Incineration with energy recovery",
+        56115410
+      ],
+      [
+        "Hampshire County Council",
+        130,
+        -1,
+        5,
+        "Veolia ES Hampshire Ltd",
+        "PO35QH",
+        "Incineration with energy recovery",
+        123558620
+      ],
+      [
+        "Hampshire County Council",
+        143,
+        -1,
+        5,
+        "Veolia ES Hampshire Ltd",
+        "SO404BD",
+        "Incineration with energy recovery",
+        123865100
+      ]
+    ]
+  },
+  "u24": {
+    "title": "Dorset · waste destinations",
+    "kind": "Council",
+    "url": "https://www.dorsetcouncil.gov.uk/w/what-happens-to-our-waste",
+    "note": "The council’s table lists Parley for wood and garden waste, Piddlehinton among the food waste destinations and Recresco in South Wales for glass.",
+    "rows": [
+      [
+        "Dorset Council",
+        18,
+        -1,
+        1,
+        "Eco Sustainable Solutions Ltd",
+        "BH236BG",
+        "Reprocessor - recycling",
+        7358340
+      ],
+      [
+        "Dorset Council",
+        38,
+        -1,
+        1,
+        "Recresco Limited - Cwmbran",
+        "NP445BE",
+        "Reprocessor - recycling",
+        10289960
+      ],
+      [
+        "Dorset Council",
+        77,
+        -1,
+        2,
+        "Eco Sustainable Solutions Ltd",
+        "DT27TU",
+        "Anaerobic or Aerobic Digestion Segregated",
+        15451350
+      ],
+      [
+        "Dorset Council",
+        79,
+        -1,
+        3,
+        "Eco Sustainable Solutions Ltd",
+        "BH236BG",
+        "Windrow or other composting",
+        26398000
+      ]
+    ]
+  },
+  "north_1": {
+    "title": "Cotswold · recycling destinations",
+    "kind": "Council",
+    "url": "https://cotswold.gov.uk/bins-and-recycling/what-happens-to-your-recycling/",
+    "note": "The district lists Freeths at Cricklade for card, Novelis in Warrington for aluminium, Port Talbot for steel and Hills at Purton for garden waste.",
+    "rows": [
+      [
+        "Cotswold District Council",
+        16,
+        -1,
+        1,
+        "Novelis UK Ltd",
+        "WA41NN",
+        "Reprocessor - recycling",
+        205035
+      ],
+      [
+        "Cotswold District Council",
+        18,
+        -1,
+        1,
+        "Tata Steel UK Limited",
+        "SA132NG",
+        "Reprocessor - recycling",
+        615103
+      ],
+      [
+        "Cotswold District Council",
+        32,
+        -1,
+        1,
+        "Jeremy Mark Freeth",
+        "SN66JR",
+        "Exporter - recycling",
+        2399754
+      ],
+      [
+        "Cotswold District Council",
+        44,
+        -1,
+        3,
+        "Hills Waste Solution Limited",
+        "SN54HG",
+        "Windrow or other composting",
+        9330960
+      ]
+    ]
+  },
+  "summer6": {
+    "title": "Somerset tracker 2024–25, p. 4",
+    "kind": "Context only",
+    "url": "https://somersetcc.sharepoint.com/:b:/s/SCCPublic/IQBnAPor5UEFRrYh_xl_9IFDAesINV7IoAYYqNFwKgmJcXg?e=9QmFBY&download=1#page=4",
+    "note": "The tonnage agrees, but the tracker says Port Talbot and the return names Neath Abbey Wharf. The broader area is Neath Port Talbot. The receiving plant needs confirmation.",
+    "rows": [
+      [
+        "Somerset Council",
+        6,
+        -1,
+        1,
+        "SIMS Group U K Ltd",
+        "SA106BL",
+        "Reprocessor - recycling",
+        40960
+      ]
+    ]
+  },
+  "lancc": {
+    "title": "Lancashire County · recycling",
+    "kind": "Regional service",
+    "url": "https://www.lancashire.gov.uk/waste-and-recycling/reduce-reuse-recycle/how-we-deal-with-your-waste/what-happens-to-your-recycling/what-happens-to-your-recycling/",
+    "note": "County guidance directs collected glass, cans and plastic to Leyland. The return identifies a sorting plant there and reports matching output materials.",
+    "rows": [
+      [
+        "Chorley Borough Council",
+        8,
+        -1,
+        0,
+        "Global Renewables Lancashire Operations Ltd",
+        "PR266TS",
+        "Materials recovery facility",
+        6958680
+      ],
+      [
+        "Fylde Borough Council",
+        20,
+        -1,
+        0,
+        "Global Renewables Lancashire Operations Ltd",
+        "PR266TS",
+        "Materials recovery facility",
+        4268260
+      ],
+      [
+        "Hyndburn Borough Council",
+        17,
+        -1,
+        0,
+        "Global Renewables Lancashire Operations Ltd",
+        "PR266TS",
+        "Materials recovery facility",
+        3443120
+      ],
+      [
+        "Lancaster City Council",
+        85,
+        -1,
+        0,
+        "Global Renewables Lancashire Operations Ltd",
+        "PR266TS",
+        "Materials recovery facility",
+        754370
+      ],
+      [
+        "Pendle Borough Council",
+        14,
+        -1,
+        0,
+        "Global Renewables Lancashire Operations Ltd",
+        "PR266TS",
+        "Materials recovery facility",
+        3958630
+      ],
+      [
+        "Preston City Council",
+        19,
+        -1,
+        0,
+        "Global Renewables Lancashire Operations Ltd",
+        "PR266TS",
+        "Materials recovery facility",
+        2903220
+      ],
+      [
+        "Ribble Valley Borough Council",
+        16,
+        -1,
+        0,
+        "Global Renewables Lancashire Operations Ltd",
+        "PR266TS",
+        "Materials recovery facility",
+        2339150
+      ],
+      [
+        "Rossendale Borough Council",
+        8,
+        -1,
+        0,
+        "Global Renewables Lancashire Operations Ltd",
+        "PR266TS",
+        "Materials recovery facility",
+        2950130
+      ],
+      [
+        "South Ribble Borough Council",
+        12,
+        -1,
+        0,
+        "Global Renewables Lancashire Operations Ltd",
+        "PR266TS",
+        "Materials recovery facility",
+        6531910
+      ],
+      [
+        "West Lancashire Borough Council",
+        4,
+        -1,
+        0,
+        "Global Renewables Lancashire Operations Ltd",
+        "PR266TS",
+        "Materials recovery facility",
+        5913280
+      ],
+      [
+        "Wyre Borough Council",
+        24,
+        -1,
+        0,
+        "Global Renewables Lancashire Operations Ltd",
+        "PR266TS",
+        "Materials recovery facility",
+        4239960
+      ]
+    ]
+  },
+  "lancop": {
+    "title": "Lancashire Renewables · Leyland",
+    "kind": "Context only",
+    "url": "https://www.lancashirerenewables.co.uk/leyland/",
+    "note": "The operator confirms the Leyland plant sorts household plastics, cans and glass. It does not list the individual sending councils.",
+    "rows": [
+      [
+        "Chorley Borough Council",
+        8,
+        -1,
+        0,
+        "Global Renewables Lancashire Operations Ltd",
+        "PR266TS",
+        "Materials recovery facility",
+        6958680
+      ],
+      [
+        "Fylde Borough Council",
+        20,
+        -1,
+        0,
+        "Global Renewables Lancashire Operations Ltd",
+        "PR266TS",
+        "Materials recovery facility",
+        4268260
+      ],
+      [
+        "Hyndburn Borough Council",
+        17,
+        -1,
+        0,
+        "Global Renewables Lancashire Operations Ltd",
+        "PR266TS",
+        "Materials recovery facility",
+        3443120
+      ],
+      [
+        "Lancaster City Council",
+        85,
+        -1,
+        0,
+        "Global Renewables Lancashire Operations Ltd",
+        "PR266TS",
+        "Materials recovery facility",
+        754370
+      ],
+      [
+        "Pendle Borough Council",
+        14,
+        -1,
+        0,
+        "Global Renewables Lancashire Operations Ltd",
+        "PR266TS",
+        "Materials recovery facility",
+        3958630
+      ],
+      [
+        "Preston City Council",
+        19,
+        -1,
+        0,
+        "Global Renewables Lancashire Operations Ltd",
+        "PR266TS",
+        "Materials recovery facility",
+        2903220
+      ],
+      [
+        "Ribble Valley Borough Council",
+        16,
+        -1,
+        0,
+        "Global Renewables Lancashire Operations Ltd",
+        "PR266TS",
+        "Materials recovery facility",
+        2339150
+      ],
+      [
+        "Rossendale Borough Council",
+        8,
+        -1,
+        0,
+        "Global Renewables Lancashire Operations Ltd",
+        "PR266TS",
+        "Materials recovery facility",
+        2950130
+      ],
+      [
+        "South Ribble Borough Council",
+        12,
+        -1,
+        0,
+        "Global Renewables Lancashire Operations Ltd",
+        "PR266TS",
+        "Materials recovery facility",
+        6531910
+      ],
+      [
+        "West Lancashire Borough Council",
+        4,
+        -1,
+        0,
+        "Global Renewables Lancashire Operations Ltd",
+        "PR266TS",
+        "Materials recovery facility",
+        5913280
+      ],
+      [
+        "Wyre Borough Council",
+        24,
+        -1,
+        0,
+        "Global Renewables Lancashire Operations Ltd",
+        "PR266TS",
+        "Materials recovery facility",
+        4239960
+      ]
+    ]
+  },
+  "nornews": {
+    "title": "Norse · NEWS partnership",
+    "kind": "Context only",
+    "url": "https://norsegroup.co.uk/partnerships/news/",
+    "note": "Norse names the seven councils and confirms that NEWS runs the Costessey sorting plant. The service guide links the collections to that plant.",
+    "rows": [
+      [
+        "Breckland Council",
+        9,
+        -1,
+        0,
+        "Norfolk Environmental Waste Services Ltd",
+        "NR50TL",
+        "Materials recovery facility",
+        12645850
+      ],
+      [
+        "Broadland District Council",
+        4,
+        -1,
+        0,
+        "Norfolk Environmental Waste Services Ltd",
+        "NR50TL",
+        "Materials recovery facility",
+        11723780
+      ],
+      [
+        "Great Yarmouth Borough Council",
+        12,
+        -1,
+        0,
+        "Norfolk Environmental Waste Services Ltd",
+        "NR50TL",
+        "Materials recovery facility",
+        8134650
+      ],
+      [
+        "Kings Lynn and West Norfolk Borough Council",
+        8,
+        -1,
+        0,
+        "Norfolk Environmental Waste Services Ltd",
+        "NR50TL",
+        "Materials recovery facility",
+        14081840
+      ],
+      [
+        "North Norfolk District Council",
+        4,
+        -1,
+        0,
+        "Norfolk Environmental Waste Services Ltd",
+        "NR50TL",
+        "Materials recovery facility",
+        10470680
+      ],
+      [
+        "Norwich City Council",
+        4,
+        -1,
+        0,
+        "Norfolk Environmental Waste Services Ltd",
+        "NR50TL",
+        "Materials recovery facility",
+        10447940
+      ],
+      [
+        "South Norfolk Council",
+        9,
+        -1,
+        0,
+        "Norfolk Environmental Waste Services Ltd",
+        "NR50TL",
+        "Materials recovery facility",
+        12634320
+      ]
+    ]
+  },
+  "norop_1": {
+    "title": "Norse · recycling operations",
+    "kind": "Context only",
+    "url": "https://norsegroup.co.uk/ai-and-the-future-of-waste/",
+    "note": "NEWS describes handling mixed recycling for Norfolk’s city, district and borough councils.",
+    "rows": [
+      [
+        "Breckland Council",
+        9,
+        -1,
+        0,
+        "Norfolk Environmental Waste Services Ltd",
+        "NR50TL",
+        "Materials recovery facility",
+        12645850
+      ],
+      [
+        "Broadland District Council",
+        4,
+        -1,
+        0,
+        "Norfolk Environmental Waste Services Ltd",
+        "NR50TL",
+        "Materials recovery facility",
+        11723780
+      ],
+      [
+        "Great Yarmouth Borough Council",
+        12,
+        -1,
+        0,
+        "Norfolk Environmental Waste Services Ltd",
+        "NR50TL",
+        "Materials recovery facility",
+        8134650
+      ],
+      [
+        "Kings Lynn and West Norfolk Borough Council",
+        8,
+        -1,
+        0,
+        "Norfolk Environmental Waste Services Ltd",
+        "NR50TL",
+        "Materials recovery facility",
+        14081840
+      ],
+      [
+        "North Norfolk District Council",
+        4,
+        -1,
+        0,
+        "Norfolk Environmental Waste Services Ltd",
+        "NR50TL",
+        "Materials recovery facility",
+        10470680
+      ],
+      [
+        "Norwich City Council",
+        4,
+        -1,
+        0,
+        "Norfolk Environmental Waste Services Ltd",
+        "NR50TL",
+        "Materials recovery facility",
+        10447940
+      ],
+      [
+        "South Norfolk Council",
+        9,
+        -1,
+        0,
+        "Norfolk Environmental Waste Services Ltd",
+        "NR50TL",
+        "Materials recovery facility",
+        12634320
+      ]
+    ]
+  }
+}

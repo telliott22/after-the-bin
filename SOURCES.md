@@ -14,9 +14,9 @@ The public map covers 321 reporting authorities and 20,947 mapped links. There a
 
 | Public map category | Links | Meaning |
 |---|---:|---|
-| Route supported | 12 | A second publication describes the relationship for this authority or its regional service. It may come from the same organisation. It cannot certify annual weight or individual loads. |
-| Site matched | 8,068 | The destination can be linked to a facility record. There is no separate route confirmation in the evidence used here. |
-| Council report | 11,017 | The council supplies a mappable destination. Independent site evidence is insufficient. |
+| Route supported | 139 | A second publication describes the relationship for this authority or its regional service. It may come from the same organisation. It cannot certify annual weight or individual loads. |
+| Site matched | 7,995 | The destination can be linked to a facility record. There is no separate route confirmation in the evidence used here. |
+| Council report | 10,963 | The council supplies a mappable destination. Independent site evidence is insufficient. |
 | Possible intermediary | 979 | An endpoint has an office, exporter or broker indicator. This can include the sending end of an onward leg. |
 | Check details | 871 | A conflict or caution takes priority. Examples include conflicting postcodes, recovered points, an ambiguous process or a China-labelled endpoint. |
 
@@ -34,6 +34,12 @@ The separate **Transparency** measure tracks the extent of reported treatment ou
 - [ONS](https://geoportal.statistics.gov.uk/), [GeoNames](https://www.geonames.org/), [Natural Earth](https://www.naturalearthdata.com/) and [BAG / PDOK](https://www.pdok.nl/) supply geographic context. See [attributions](README.md#source-credits). Straight-line estimates use representative map positions. Many actual routes include intermediate transfers. Distances to country-only points are omitted in the CSV.
 
 The government data above contain public sector information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). File URLs are in [sources.json](tools/sources.json) and [inputs.py](tools/inputs.py). The map stores derived results and outbound references.
+
+## Scope of the publication review
+
+The [report register](REPORTS.md) links 35 further publications to 212 records. It explains which sources identify operators, which restate council accounts, and which only name an eventual destination. The earlier edition had 12 supported links because just a few relationships had explicit second accounts. Permit matching and repeated returns from previous years do not establish movements. Restricted operator returns are excluded from the public build.
+
+As checked on 31 December 2026, the [Defra production specification](https://defra.github.io/waste-tracking-service/production/apiSpecifications/ReceiptAPI.yml) documents submission and amendment of receipts, production approval testing and five reference lists. It provides no movement lookup or public feed. The [data access policy](https://www.gov.uk/government/consultations/implementation-of-mandatory-digital-waste-tracking/outcome/government-response#data-access-data-retention-and-sensitive-information) describes public releases at aggregate level. The map uses no private tracking-service credentials or records.
 
 ## Examples and second accounts
 

@@ -105,6 +105,10 @@ function evidencePanel(r, model) {
         ' returns at matching coordinates. The map uses the most cautious rating.',
     );
   const sources = [source(hrefs.q, 'Defra Q100')];
+  for (const paper of r.papers) {
+    lines.push(paper.kind + ' · ' + paper.note);
+    sources.push(source(paper.url, paper.title));
+  }
   if (prtr) {
     lines.push(
       (risk === 'fallback'
@@ -388,6 +392,12 @@ function auditCsv(edges, streams) {
       'previous_start_years',
       'permit_notice',
       'source_note',
+      'additional_evidence_type',
+      'additional_publication',
+      'additional_url',
+      'additional_evidence',
+      'operator_supported_record',
+      'operator_or_regional_supported_record',
       'link',
     ],
   ];
@@ -420,6 +430,9 @@ function auditCsv(edges, streams) {
           .join(' '),
         path ? 'https://www.gov.uk' + path : '',
         accounts[r.note]?.[1] || hrefs[r.note] || '',
+        ...['kind', 'title', 'url', 'note'].map((field) => r.papers.map((p) => p[field]).join(' | ')),
+        r.rank === 4 && r.operator ? 'yes' : 'no',
+        r.rank === 4 && r.external ? 'yes' : 'no',
         'https://telliott22.github.io/after-the-bin/#council=' +
           encodeURIComponent(e.a.name) +
           '&step=' +

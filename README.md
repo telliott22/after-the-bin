@@ -10,6 +10,8 @@ An interactive map of waste reported by 321 English authorities in April 2024 to
 
 Turn on **Route confidence** to compare council reports with facility records and second accounts. Choose **Explore links** to inspect anomalies, domestic distances or overseas routes. Download the filtered records as CSV. A supported route can still have an uncertain annual weight. No category certifies a particular load.
 
+The [council and operator report register](REPORTS.md) documents the review of 35 additional publications. Of 139 supported links, 25 have operator accounts and another 75 have regional service evidence. The remaining 39 rely on further accounts from the reporting body or its scheme. No receipt-level verification is implied.
+
 ## Using the map
 
 - Hover over an area to dim other routes. Click or tap to inspect an authority. Choose a first stop to see the next steps, or choose **Overseas** to jump to the first foreign receiver on each path.

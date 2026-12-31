@@ -80,6 +80,17 @@ async function test() {
     await page.click('.back:has-text("Coleshill")');
     assert.match(await page.innerText('.evidence'), /road-sweepings/);
     await page.click('#panel .close');
+    await page.selectOption('#scope', 'operator');
+    assert.match(await page.innerText('#browse'), /25 links/);
+    await page.click('#browse');
+    await page.fill('#look', 'Bromsgrove');
+    await page.locator('#rows button').first().click();
+    assert.match(await page.innerText('.evidence'), /Severn Waste Services/);
+    await page.click('#panel .close');
+    await page.selectOption('#scope', 'external');
+    assert.match(await page.innerText('#browse'), /100 links/);
+    await page.selectOption('#scope', 'destinations');
+    assert.match(await page.innerText('#browse'), /13 links/);
     await page.selectOption('#scope', 'supported');
     await page.click('#browse');
     await page.fill('#look', 'Harrow');

@@ -59,6 +59,10 @@ const hues = ['#ff8885', '#ffbd6a', '#ebd58c', '#79b6ff', '#65e8c1'];
 const filterRoute = (e, view) =>
   view === 'all' ||
   (view === 'supported' && e.rank === 4) ||
+  (view === 'operator' && e.rank === 4 && e.records.every((r) => r.operator)) ||
+  (view === 'external' && e.rank === 4 && e.records.every((r) => r.external)) ||
+  (view === 'destinations' &&
+    e.records.some((r) => r.papers.some((p) => p.kind === 'Destination only'))) ||
   (view === 'sites' && e.rank >= 3) ||
   (view === 'review' && e.rank < 2) ||
   (view === 'far' && e.dist >= 200 && !e.abroad) ||
@@ -121,6 +125,9 @@ function wasteModel(data) {
           history,
           note,
           checks,
+          papers: (data.citations?.[name + '|' + a.rows.length] || []).map(
+            (key) => data.publications[key],
+          ),
           children: [],
         };
       const [, risk, notice, , prtr] = site.proof;
@@ -132,11 +139,17 @@ function wasteModel(data) {
             ? 'parent'
             : problems.find((k) => ['china', 'postcode', 'fallback'].includes(k)) ||
               problems.find(Boolean);
+      r.operator =
+        ['tyseley', 'cerc', 'wilton'].includes(note) || r.papers.some((p) => p.kind === 'Operator');
+      r.external =
+        r.operator ||
+        ['west', 'beddington'].includes(note) ||
+        r.papers.some((p) => p.kind === 'Regional service');
       r.rank = r.alert
         ? ['office', 'broker'].includes(r.alert)
           ? 1
           : 0
-        : note || checks?.[0] || checks?.[1]
+        : note || r.external || r.papers.some((p) => p.kind === 'Council') || checks?.[0] || checks?.[1]
           ? 4
           : notice || prtr || (checks && Object.keys(checks[3]).length)
             ? 3

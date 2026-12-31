@@ -94,6 +94,9 @@
             <select id="scope" aria-label="Filter routes">
               <option value="all">All routes</option>
               <option value="supported">Supported routes only</option>
+              <option value="operator">Operator accounts</option>
+              <option value="external">Operator or regional service</option>
+              <option value="destinations">Destination only · gaps</option>
               <option value="sites">Site matched or better</option>
               <option value="review">Needs review</option>
               <option value="far">UK links ≥ 200 km</option>
@@ -187,7 +190,17 @@
       </p>
       <p>
         <b>Route supported</b> means another published account describes the relationship or a receiver
-        identifies the supplier. It does not confirm individual loads or annual tonnes.
+        identifies the supplier. It does not confirm individual loads or annual tonnes. This includes
+        councils describing their own routes. Choose <b>Operator accounts</b> for the narrower set
+        supported by waste operators. Regional services may share data with councils.
+        <b>Destination only</b> shows cases where a report names a destination but leaves an earlier
+        handoff unconfirmed. These cases earn no upgrade.
+        <a
+          href="https://github.com/telliott22/after-the-bin/blob/main/REPORTS.md"
+          target="_blank"
+          rel="noopener"
+          >Read the report register ↗</a
+        >
         <b>Site matched</b> means a permit or operator and postcode match the destination in a public
         facility record or an operator return. A permit can predate or postdate the return.
         <b>Council report</b> relies on the reported location alone.

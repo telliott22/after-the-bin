@@ -379,4 +379,32 @@ def attach(w, data):
         sum(bool(i[2]) for i in info),
         flush=True,
     )
+    attach_publications(w["stops"], data)
     return data
+
+
+def attach_publications(stops, data):
+    """Fail closed if a new edition changes any manually reviewed record."""
+    catalog = json.loads((here / "route_evidence.json").read_text())
+    by_name = {a: rows for a, _, rows in data["authorities"]}
+    citations = defaultdict(list)
+    publications = {}
+    for key, entry in catalog.items():
+        rows = entry.pop("rows")
+        if not entry["url"].startswith("https://") or not rows:
+            raise ValueError(f"Missing publication for {key}")
+        publications[key] = entry
+        for expected in rows:
+            a, j = expected[:2]
+            records = by_name[a]
+            parent, k, kg, stream = records[j][:4]
+            name, kind, _, pc = stops[k][:4]
+            actual = [a, j, parent, stream, name, pc, kind, kg]
+            if parent >= 0:
+                sender = stops[records[parent][1]]
+                actual.extend([sender[0], sender[3]])
+            if expected != actual:
+                raise ValueError(f"Review source {key} again for {a} step {j}")
+            citations[f"{a}|{j}"].append(key)
+    data["publications"] = publications
+    data["citations"] = citations
