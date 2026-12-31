@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#06121b" />
+    <meta
+      name="description"
+      content="Follow waste from 321 English authorities to reported processors in the UK and overseas. Explore six waste streams and see where the records stop."
+    />
+    <title>After the Bin · Waste flows from England</title>
+    <link rel="icon" href="mark.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="flows.js"></script>
+    <script defer src="model.js"></script>
+    <script defer src="map.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <main id="atlas" aria-label="Waste flows">
+      <div
+        id="map"
+        role="application"
+        aria-label="Interactive waste map. Drag to move, scroll to zoom, or use the council search."
+        tabindex="0"
+      >
+        <canvas id="ground"></canvas><canvas id="traffic"></canvas><canvas id="labels"></canvas>
+      </div>
+      <div id="loading" role="status">Mapping waste routes…</div>
+      <div id="tooltip" hidden></div>
+      <section class="left">
+        <header>
+          <img src="mark.svg" width="38" height="38" alt="" />
+          <div>
+            <h1>After the Bin</h1>
+            <p>England <i></i> 2024/25</p>
+          </div>
+          <button
+            id="info"
+            title="About and data sources"
+            aria-label="About and data sources"
+            class="icon"
+          >
+            <svg viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="9" />
+              <path d="M12 11v5m0-9v.5" />
+            </svg>
+          </button>
+        </header>
+        <div class="finder glass">
+          <svg viewBox="0 0 24 24">
+            <circle cx="10.5" cy="10.5" r="6.8" />
+            <path d="m16 16 5 5" />
+          </svg>
+          <input
+            id="query"
+            type="search"
+            autocomplete="off"
+            placeholder="Find a council or county"
+            aria-label="Find a council or county"
+            aria-controls="matches"
+            aria-expanded="false"
+            aria-autocomplete="list"
+            role="combobox"
+          /><kbd>/</kbd>
+          <div id="matches" role="listbox" hidden></div>
+        </div>
+        <aside class="glass" id="panel" hidden aria-label="Selected authority"></aside>
+      </section>
+      <div class="right">
+        <section id="key" class="glass">
+          <button id="legendHead" aria-expanded="true" aria-controls="keyBody">
+            <span class="eyebrow">Waste streams</span
+            ><svg viewBox="0 0 24 24"><path d="m6 15 6-6 6 6" /></svg>
+          </button>
+          <div id="keyBody">
+            <div id="keys"></div>
+            <div class="keyFoot">
+              <button id="showAll">Show all</button
+              ><button id="isolate" aria-pressed="false" title="Select one stream at a time">
+                Solo
+              </button>
+            </div>
+          </div>
+        </section>
+        <section class="glass layer">
+          <button id="trace" aria-pressed="false">
+            <svg viewBox="0 0 24 24"><path d="m2 8 10-5 10 5-10 5zm0 4 10 5 10-5M2 16l10 5 10-5" /></svg
+            >Transparency<span class="toggle"></span>
+          </button>
+          <div id="ramp" hidden>
+            <div></div>
+            <span>0%</span><span>Traced</span><span>100%</span>
+          </div>
+        </section>
+      </div>
+      <section id="summary" class="glass"></section>
+      <div id="toolbar" class="glass">
+        <button id="pause" class="icon" title="Pause animation" aria-label="Pause animation"></button>
+        <div class="divider"></div>
+        <button id="home" aria-pressed="true" title="Fit UK">UK</button>
+        <button id="world" aria-pressed="false" title="See international routes">World</button>
+        <div class="divider"></div>
+        <button id="out" class="icon" title="Zoom out" aria-label="Zoom out">
+          <svg viewBox="0 0 24 24"><path d="M5 12h14" /></svg>
+        </button>
+        <button id="in" class="icon" title="Zoom in" aria-label="Zoom in">
+          <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14" /></svg>
+        </button>
+      </div>
+      <div id="level" class="glass">
+        <button id="local" aria-pressed="true">Districts</button
+        ><button id="county" aria-pressed="false">County &amp; joint</button>
+      </div>
+      <div id="hint">Hover to highlight · Click to explore</div>
+    </main>
+    <dialog id="about" class="glass">
+      <form method="dialog"><button class="close" aria-label="Close">×</button></form>
+      <div class="eyebrow">Data &amp; method · April 2024 to March 2025</div>
+      <h2>Where does our waste go?</h2>
+      <p>
+        Explore annual returns from 321 English authorities. Scotland, Wales and Northern Ireland may
+        receive waste but are outside this collection dataset. Hover or tap an area. Switch to
+        <b>County &amp; joint</b> for separate disposal returns, or find any authority by name.
+      </p>
+      <h3>Reading the lines</h3>
+      <p>
+        Each colour follows the original collection stream, even after sorting. Wider lines carry more
+        reported weight. Moving lights show direction only. The map links reported handoffs, not actual
+        vehicle routes. The same material can pass through several processors. Totals count only the
+        first recorded inputs in each authority’s return.
+      </p>
+      <p>
+        Representative council points connect to approximate postcodes, postcode districts, towns or
+        country points. A registered address can be an office. Each line needs two known locations.
+        Unmapped branches remain in the details. Select <b>World</b> for overseas routes. A foreign
+        address alone cannot establish receipt. China-labelled destinations need verification.
+      </p>
+      <h3>Transparency</h3>
+      <p>
+        The score is the share of first-receipt weight linked to an identifiable reported final site.
+        This includes named landfill, processing and declared losses at identified plants. Generic
+        exporters, missing site details, unknown outcomes and China-labelled endpoints are excluded. This
+        measures reporting detail, not recycling success. Grey means no reported input for the selected
+        streams.
+      </p>
+      <p>
+        When outputs exceed input, we scale them proportionally to fit. Shortfalls stay unknown. Councils
+        report different streams and overlapping parts of the system, so compare like with like.
+        Site-wide records are excluded.
+      </p>
+      <h3>Open data</h3>
+      <p>
+        <a href="https://www.data.gov.uk/dataset/0e0c12d8-24f6-461f-b4bc-f6d6a5bf2de5/waste-data-flow"
+          >Defra WasteDataFlow Q100</a
+        >
+        and <a href="https://geoportal.statistics.gov.uk/">ONS district boundaries</a>. Contains public
+        sector information licensed under the
+        <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+          >Open Government Licence v3.0</a
+        >. Contains OS data © Crown copyright and database right 2024. Contains National Statistics data
+        © Crown copyright and database right 2024.
+      </p>
+      <p>
+        Derived from <a href="https://www.geonames.org/">GeoNames</a> postcodes and towns,
+        <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Contains Royal Mail data ©
+        Royal Mail copyright and database right 2026. Dutch address points from
+        <a href="https://www.pdok.nl/">BAG / PDOK</a>. World outlines by
+        <a href="https://www.naturalearthdata.com/">Natural Earth</a>.
+      </p>
+      <a href="https://github.com/telliott22/after-the-bin">Source, data rules &amp; limitations ↗</a>
+    </dialog>
+  </body>
+</html>
