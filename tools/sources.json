@@ -1,0 +1,18 @@
+{
+  "q0": "https://s3.eu-west-1.amazonaws.com/data.defra.gov.uk/Waste/Q100+Waste+Collectink+data+England+2024-25.csv",
+  "q1": "https://s3.eu-west-1.amazonaws.com/data.defra.gov.uk/Waste/Q100+Waste+Collection+data+England+2023-24v2.csv",
+  "q2": "https://s3.eu-west-1.amazonaws.com/data.defra.gov.uk/Waste/Q100_Waste_collection_data_England_2022_23.csv",
+  "q3": "https://s3.eu-west-1.amazonaws.com/data.defra.gov.uk/Waste/Q100_Waste_collection_data_England_2021-22.csv",
+  "q4": "https://s3.eu-west-1.amazonaws.com/data.defra.gov.uk/Waste/Q100_Waste_collection_data_England_2020-21.csv",
+  "q5": "https://s3.eu-west-1.amazonaws.com/data.defra.gov.uk/Waste/Q100_Waste_collection_data_England_2019-20.csv",
+  "q6": "https://s3.eu-west-1.amazonaws.com/data.defra.gov.uk/Waste/Q100_Waste_collection_data_England_2014-15.csv",
+  "q7": "https://s3.eu-west-1.amazonaws.com/data.defra.gov.uk/Waste/Q100_Waste_collection_data_England_2018-19.csv",
+  "q8": "https://s3.eu-west-1.amazonaws.com/data.defra.gov.uk/Waste/Q100_Data_England_2017_2018.csv",
+  "q9": "https://s3.eu-west-1.amazonaws.com/data.defra.gov.uk/Waste/Q100_Data_England_2016_2017_rev.csv",
+  "q10": "https://s3.eu-west-1.amazonaws.com/data.defra.gov.uk/Waste/Q100_Data_England_2015_2016_rev.csv",
+  "ship1": "https://environment.data.gov.uk/api/file/download?fileDataSetId=d1ce9258-2c6e-4528-a841-52ea17c0ca51&fileName=International%20Waste%20Shipments%20RDF%20SRF%20Exported%20from%20England%202025%20Notifier.xlsx",
+  "ship2": "https://environment.data.gov.uk/api/file/download?fileDataSetId=d1ce9258-2c6e-4528-a841-52ea17c0ca51&fileName=International%20Waste%20Shipments%20RDF%20SRF%20Exported%20from%20England%202017-2024%20Notifier.zip",
+  "search": "https://www.gov.uk/api/search.json?filter_organisations=environment-agency&q=%22environmental%20permit%20issued%22&count=500&fields=title,link,description,public_timestamp&order=public_timestamp",
+  "prtr": "https://assets.publishing.service.gov.uk/media/6a633033243ee000f7127f33/uk_prtr_dataset_2024.csv",
+  "pkg": "https://assets.publishing.service.gov.uk/media/6b2501eae5a4867a05ed2928/Public_register_of_reprocessors_and_exporters_18_Dec_2026.csv"
+}

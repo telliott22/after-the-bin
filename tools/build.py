@@ -5,6 +5,7 @@ from collections import Counter, defaultdict
 from flows import geography, traces
 from inputs import acquire, root, raw
 from coverage_rules import enrich
+from evidence import attach
 
 STREAMS = [
     "Mixed recycling",
@@ -113,28 +114,30 @@ def compact(w):
         groups = {}
         mass = 0
 
-        def visit(r, parent, stream):
+        def visit(r, parent, stream, quarter):
             key, _, k, kg, action = r[:5]
             sig = parent, k, stream, action
             if sig not in groups:
                 groups[sig] = len(records)
-                records.append([parent, k, 0, stream, action, [0] * 6, Counter()])
+                records.append([parent, k, 0, stream, action, [0] * 6, Counter(), 0])
             j = groups[sig]
             entry = records[j]
             entry[2] += kg
+            if kg > 0:
+                entry[7] |= 1 << quarter
             for material, v in r[5]:
                 entry[6][material] += v
             if key in w["ledger"]:
                 bucket, v, _, _ = w["ledger"][key]
                 entry[5][bucket] += v
             for sub in child[key]:
-                visit(sub, j, stream)
+                visit(sub, j, stream, quarter)
 
         for r in child[0]:
-            visit(r, -1, STREAMS.index(r[9]))
+            visit(r, -1, STREAMS.index(r[9]), r[7])
             mass += r[3]
         for j in range(len(records) - 1, -1, -1):
-            p, k, v, s, act, bands, materials = records[j]
+            p, k, v, s, act, bands, materials, _ = records[j]
             if p >= 0:
                 for i, m in enumerate(bands):
                     records[p][5][i] += m
@@ -151,7 +154,8 @@ def compact(w):
 
 def build():
     acquire()
-    payload = compact(enrich(traces()))
+    w = enrich(traces())
+    payload = attach(w, compact(w))
     b = json.dumps(
         payload, ensure_ascii=False, separators=(",", ":"), allow_nan=False
     ).encode()

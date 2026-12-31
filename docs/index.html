@@ -14,6 +14,7 @@
     <script defer src="flows.js"></script>
     <script defer src="model.js"></script>
     <script defer src="map.js"></script>
+    <script defer src="checks.js"></script>
     <script defer src="app.js"></script>
   </head>
   <body>
@@ -84,6 +85,23 @@
           </div>
         </section>
         <section class="glass layer">
+          <button id="confidence" aria-pressed="false">
+            <svg viewBox="0 0 24 24"><path d="M12 2l8 3v6q0 7-8 11Q4 18 4 11V5zM8 11l3 3 5-6" /></svg
+            >Route confidence<span class="toggle"></span>
+          </button>
+          <div id="checkBody" hidden>
+            <div id="bands"></div>
+            <select id="scope" aria-label="Filter routes">
+              <option value="all">All routes</option>
+              <option value="supported">Supported routes only</option>
+              <option value="sites">Site matched or better</option>
+              <option value="review">Needs review</option>
+              <option value="far">UK links ≥ 200 km</option>
+              <option value="exports">Overseas links</option>
+            </select>
+            <button id="browse" class="action">Explore links →</button>
+            <p>Map lines only · Inputs stay fixed</p>
+          </div>
           <button id="trace" aria-pressed="false">
             <svg viewBox="0 0 24 24"><path d="m2 8 10-5 10 5-10 5zm0 4 10 5 10-5M2 16l10 5 10-5" /></svg
             >Transparency<span class="toggle"></span>
@@ -94,6 +112,7 @@
           </div>
         </section>
       </div>
+      <div id="privateLabel" hidden>Private · Site checks</div>
       <section id="summary" class="glass"></section>
       <div id="toolbar" class="glass">
         <button id="pause" class="icon" title="Pause animation" aria-label="Pause animation"></button>
@@ -114,6 +133,31 @@
       </div>
       <div id="hint">Hover to highlight · Click to explore</div>
     </main>
+    <dialog class="glass" id="audit">
+      <form method="dialog"><button class="close" aria-label="Close">×</button></form>
+      <div class="eyebrow">Route evidence · <span id="resultCount"></span></div>
+      <h2 id="auditTitle">Routes</h2>
+      <div class="tools">
+        <input
+          type="search"
+          id="look"
+          aria-label="Filter records"
+          placeholder="Council, site or permit"
+        /><select id="order" aria-label="Sort routes">
+          <option value="weight">Tonnes</option>
+          <option value="distance">Distance</option>
+        </select>
+      </div>
+      <p class="small">
+        Distance uses map points. Select a link to inspect its evidence. Long journeys alone are no sign
+        of error.
+      </p>
+      <div id="rows"></div>
+      <div class="panelFoot">
+        <button id="more" class="action">Show more ↓</button
+        ><button id="download" class="action">Download records ↓</button>
+      </div>
+    </dialog>
     <dialog id="about" class="glass">
       <form method="dialog"><button class="close" aria-label="Close">×</button></form>
       <div class="eyebrow">Data &amp; method · April 2024 to March 2025</div>
@@ -135,6 +179,45 @@
         country points. A registered address can be an office. Each line needs two known locations.
         Unmapped branches remain in the details. Select <b>World</b> for overseas routes. A foreign
         address alone cannot establish receipt. China-labelled destinations need verification.
+      </p>
+      <h3>Route confidence</h3>
+      <p>
+        Turn this on to colour lines by evidence. Stream selections still apply. The counts cover all
+        mapped links in the selected streams. Click a council, then a line, to see the records.
+      </p>
+      <p>
+        <b>Route supported</b> means another published account describes the relationship or a receiver
+        identifies the supplier. It does not confirm individual loads or annual tonnes.
+        <b>Site matched</b> means a permit or operator and postcode match the destination in a public
+        facility record or an operator return. A permit can predate or postdate the return.
+        <b>Council report</b> relies on the reported location alone.
+      </p>
+      <p>
+        <b>Possible intermediary</b> flags an office, broker or exporter. <b>Check details</b> flags
+        postcode differences or other evidence requiring review. A shared point uses the lowest rating
+        among its records. Earlier years require a repeat authority, stream and site identifier at each
+        facility. Historic coverage varies.
+      </p>
+      <p id="usage" hidden>
+        Private analysis only. Contains Environment Agency information © Environment Agency and database
+        right. Includes operator returns for calendar 2024 and 2025 and materials facility reports for
+        April–September 2024 and January–March 2025. Do not redistribute. Refresh within one year of
+        acquisition. Area matches are supporting context only. Source files obtained 30–31 December 2026.
+        Use this edition until 29 December 2027 at the latest.
+      </p>
+      <p>
+        Uses
+        <a href="https://www.gov.uk/search/all?keywords=environmental+permit+issued"
+          >GOV.UK permit notices</a
+        >
+        and
+        <a
+          href="https://www.data.gov.uk/dataset/5ffdf701-05c2-43b8-ba1e-e65580bbcc08/international-waste-shipments-exported-from-england1"
+          >Environment Agency fuel exports</a
+        >.
+        <a href="https://github.com/telliott22/after-the-bin/blob/main/SOURCES.md"
+          >See the source audit</a
+        >.
       </p>
       <h3>Transparency</h3>
       <p>

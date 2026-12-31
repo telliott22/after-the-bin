@@ -48,13 +48,47 @@ const project = ([x, y]) => [
   x,
   (-Math.asinh(Math.tan((Math.max(-83, Math.min(83, y)) * Math.PI) / 180)) * 180) / Math.PI,
 ];
+const levels = [
+  'Check details',
+  'Possible intermediary',
+  'Council report',
+  'Site matched',
+  'Route supported',
+];
+const hues = ['#ff8885', '#ffbd6a', '#ebd58c', '#79b6ff', '#65e8c1'];
+const filterRoute = (e, view) =>
+  view === 'all' ||
+  (view === 'supported' && e.rank === 4) ||
+  (view === 'sites' && e.rank >= 3) ||
+  (view === 'review' && e.rank < 2) ||
+  (view === 'far' && e.dist >= 200 && !e.abroad) ||
+  (view === 'exports' && e.abroad);
+function kilometres(a, b) {
+  const phi = (y) => Math.atan(Math.sinh((-y * Math.PI) / 180));
+  const l = phi(a[1]),
+    r = phi(b[1]);
+  return Math.round(
+    12742 *
+      Math.asin(
+        Math.min(
+          1,
+          Math.sqrt(
+            Math.sin((l - r) / 2) ** 2 +
+              Math.cos(l) * Math.cos(r) * Math.sin(((a[0] - b[0]) * Math.PI) / 360) ** 2,
+          ),
+        ),
+      ),
+  );
+}
 function wasteModel(data) {
-  const sites = data.sites.map(([name, type, cc, place, x, y, precision]) => ({
+  const sites = data.sites.map(([name, type, cc, place, x, y, precision], index) => ({
+    proof: data.evidence[index],
     name,
     type,
     cc,
     place,
     point: x != null ? project([x, y]) : null,
+    raw: x != null ? [x, y] : null,
     precision,
   }));
   const edges = [];
@@ -63,6 +97,7 @@ function wasteModel(data) {
       name,
       id,
       title: shortName(name),
+      raw: point,
       point: project(point),
       rows: [],
       roots: [],
@@ -70,10 +105,44 @@ function wasteModel(data) {
       edges: [],
     };
     const grouped = new Map();
-    for (const [prev, k, kg, s, act, bands, materials] of records) {
+    for (const [prev, k, kg, s, act, bands, materials, quarters, history, note, checks] of records) {
       const parent = a.rows[prev],
         site = sites[k],
-        r = { id: a.rows.length, site, parent, kg, s, act, bands, materials, children: [] };
+        r = {
+          id: a.rows.length,
+          site,
+          parent,
+          kg,
+          s,
+          act,
+          bands,
+          materials,
+          quarters,
+          history,
+          note,
+          checks,
+          children: [],
+        };
+      const [, risk, notice, , prtr] = site.proof;
+      const problems = [risk, parent?.site.proof[1]];
+      r.alert =
+        note === 'cornwall'
+          ? 'cornwall'
+          : parent?.note === 'cornwall'
+            ? 'parent'
+            : problems.find((k) => ['china', 'postcode', 'fallback'].includes(k)) ||
+              problems.find(Boolean);
+      r.rank = r.alert
+        ? ['office', 'broker'].includes(r.alert)
+          ? 1
+          : 0
+        : note || checks?.[0] || checks?.[1]
+          ? 4
+          : notice || prtr || (checks && Object.keys(checks[3]).length)
+            ? 3
+            : 2;
+      r.dist = 0;
+      if (!site.point) r.rank = -1;
       a.rows.push(r);
       if (parent) parent.children.push(r);
       else a.roots.push(r);
@@ -96,6 +165,9 @@ function wasteModel(data) {
           length,
           s,
           kg: 0,
+          rank: 4,
+          records: [],
+          dist: kilometres(from, to),
           a,
           seed: (edges.length * 0.61803398875) % 1,
           abroad: site.cc || parent?.site.cc,
@@ -107,6 +179,9 @@ function wasteModel(data) {
       }
       r.edge = grouped.get(key);
       r.edge.kg += kg;
+      r.dist = r.edge.dist;
+      r.edge.records.push(r);
+      r.edge.rank = Math.min(r.edge.rank, r.rank);
     }
     return a;
   });
@@ -140,5 +215,14 @@ function wasteModel(data) {
     }
     return { kg, count };
   }
-  return { authorities, edges, areas, world: data.world, streams: data.streams, update };
+  return {
+    authorities,
+    edges,
+    areas,
+    world: data.world,
+    streams: data.streams,
+    update,
+    internal: data.internal,
+    fuel: data.fuel,
+  };
 }

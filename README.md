@@ -2,7 +2,13 @@
 
 [Explore the map](https://telliott22.github.io/after-the-bin/) · [Follow Harrow](https://telliott22.github.io/after-the-bin/#council=Harrow%20LB)
 
-An interactive map of waste reported by 321 English authorities in April 2024 to March 2025. It draws 20,584 positive-weight links between mapped locations, including onward handoffs abroad. The lights travel from sender to receiver. Line width represents reported tonnage in bands. Animation speed is illustrative.
+An interactive map of waste reported by 321 English authorities in April 2024 to March 2025. It draws 20,947 positive-weight links between mapped locations, including onward handoffs abroad. The lights travel from sender to receiver. Line width represents reported tonnage in bands. Animation speed is illustrative.
+
+## Route confidence
+
+[Source audit and methodology](SOURCES.md) · [Inspect the Cornwall example](https://telliott22.github.io/after-the-bin/#council=Cornwall&step=65)
+
+Turn on **Route confidence** to compare council reports with facility records and second accounts. Choose **Explore links** to inspect anomalies, domestic distances or overseas routes. Download the filtered records as CSV. A supported route can still have an uncertain annual weight. No category certifies a particular load.
 
 ## Using the map
 
@@ -27,7 +33,7 @@ Publish the contents of `docs/` to any static web host. On GitHub Pages select *
 The source is [Defra WasteDataFlow question 100](https://www.data.gov.uk/dataset/0e0c12d8-24f6-461f-b4bc-f6d6a5bf2de5/waste-data-flow). Coverage is **England as the reporting area**. Wales, Scotland, Northern Ireland and other countries can be receivers. The map shows reported handoffs during the year. It cannot verify delivery, route geometry, actual travel dates or individual loads.
 
 - Material rows can repeat the processor total. The builder counts the total once per processor input or output ID and follows the sender IDs to reconstruct the tree. Each descendant retains its original collection stream, including when a sorting plant creates rejects.
-- The headline sums first receipts only, 25,150,954.451 tonnes. Different authorities can report overlapping parts of the system, so treat this as a total of returns. Onward tonnages do not add to that headline. Geographic points cover 24,336,289.372 tonnes of first receipts. Reported items without a usable map location remain accessible in the panel.
+- The headline sums first receipts only, 25,150,954.451 tonnes. Different authorities can report overlapping parts of the system, so treat this as a total of returns. Onward tonnages do not add to that headline. Geographic points cover 24,686,038.747 tonnes of first receipts. Reported items without a usable map location remain accessible in the panel.
 - Links group identical authority, starting coordinates, ending coordinates and collection stream. A link needs two usable locations. Co-located handoffs are drawn as points. The animation samples links for performance. Map lines are annual aggregates. Points can represent more than one facility or record. Use the panel for the complete list.
 - The score divides reconciled weight at qualifying domestic or overseas final sites and identified plant losses by input weight. Each branch has a weight budget. Excess outputs are scaled proportionally with largest-remainder rounding to kilograms. Shortfalls remain unknown. The panel preserves the raw reported weights.
 - The [site and outcome rules](tools/coverage_rules.py) check for a recognised end operation and enough identifying detail, such as a UK postcode plus a name or permit. Overseas sites need address evidence and a locality match. Transfers, generic exporters, insufficient detail, unknown treatment and China-labelled endpoints are excluded. This is a measure of traceability in the returns. It cannot establish recycling quality, the final buyer of a product or where fertiliser is spread.
@@ -45,7 +51,7 @@ python tools/build.py
 node tests/data.cjs
 ```
 
-The [source URLs](tools/inputs.py) are cached in `.cache/` or the directory specified by BIN_CACHE. The builder checks mass balance before writing `docs/flows.js`. Gazetteers change over time, so update the pinned test expectations only after reviewing changes in coverage and attribution. To exercise browser interactions locally or against a deployment, run the following commands with Node.js and Playwright.
+The [base source URLs](tools/inputs.py) and [evidence inputs](tools/sources.json) are cached in `.cache/` or the directory specified by BIN_CACHE. The first run downloads all eleven annual Q100 files, national registers and matching GOV.UK publication metadata. Allow time for rate-limited requests. The builder checks mass balance before writing `docs/flows.js`. Gazetteers change over time, so update the pinned test expectations only after reviewing changes in coverage and attribution. To exercise browser interactions locally or against a deployment, run the following commands with Node.js and Playwright.
 
 ```sh
 npm install --no-save --package-lock=false playwright

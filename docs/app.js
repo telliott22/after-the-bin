@@ -13,6 +13,8 @@ const pct = (score) => (score == null ? '—' : (score * 100).toFixed(1) + '%');
 const press = (id, on) => $(id).setAttribute('aria-pressed', on);
 const state = {
   mask: all,
+  confidence: false,
+  routes: 'all',
   solo: false,
   trace: false,
   level: 'local',
@@ -39,7 +41,14 @@ async function run() {
     tip.hidden = !a;
     if (!a) return;
     tip.innerHTML = edge
-      ? '<b>' + esc(edge.site.name) + '</b><p>' + esc(edge.site.place) + ' · ' + t(edge.kg) + '</p>'
+      ? '<b>' +
+        esc(edge.site.name) +
+        '</b><p>' +
+        esc(edge.site.place) +
+        ' · ' +
+        t(edge.kg) +
+        '</p>' +
+        badge(edge.rank)
       : '<b>' +
         esc(a.title) +
         '</b><p>' +
@@ -84,6 +93,7 @@ async function run() {
     $('ramp').hidden = !state.trace;
     map.refresh();
   };
+  const updateChecks = installChecks(model, filter, select, branch, legend);
   function filter(mask) {
     state.mask = mask;
     if (state.branch && !enabled(mask, state.branch.s)) state.branch = null;
@@ -95,7 +105,7 @@ async function run() {
       '</b><p>' +
       count +
       ' authorities · ' +
-      model.edges.filter((e) => enabled(mask, e.s)).length.toLocaleString('en-GB') +
+      updateChecks().length.toLocaleString('en-GB') +
       ' mapped links</p>';
     render();
     map.refresh();
@@ -134,10 +144,14 @@ async function run() {
     if (a) map.locate(a);
   }
   function openPin(edge) {
-    const r = state.selected.rows.find((r) => r.edge === edge);
+    const r = edge.records.find((r) => r.rank === edge.rank) || edge.records[0];
     if (r) branch(r);
   }
   function branch(r) {
+    if (r?.edge && !filterRoute(r.edge, state.routes)) {
+      $('scope').value = 'all';
+      $('scope').onchange();
+    }
     state.branch = r;
     render();
     map.refresh(false);
@@ -147,7 +161,7 @@ async function run() {
   const swatch = (s) => '<i class="swatch" style="--c:' + palette[s] + '"></i>';
   function record(r) {
     const { name, type, place } = r.site;
-    const terminal = type === 'Final Destination';
+    const terminal = type === 'Final Destination' && !r.site.point;
     return (
       '<button class="dest" data-row="' +
       r.id +
@@ -157,7 +171,9 @@ async function run() {
       esc(terminal ? r.act || name : name) +
       '<p>' +
       esc([place, terminal ? 'Reported outcome' : r.act || type].filter(Boolean).join(' · ')) +
-      '</p></span><b>' +
+      '</p>' +
+      badge(r.rank) +
+      '</span><b>' +
       t(r.kg) +
       '</b></button>'
     );
@@ -189,7 +205,7 @@ async function run() {
           '<button class="back" data-row="' + node.id + '">' + esc(node.site.name) + '</button>',
         );
       const { name, type, cc, place, point, precision } = r.site;
-      const terminal = type === 'Final Destination';
+      const terminal = type === 'Final Destination' && !r.site.point;
       const gap = r.kg - r.children.reduce((sum, c) => sum + c.kg, 0);
       const gaps =
         r.children.length && Math.abs(gap) > 1
@@ -219,8 +235,11 @@ async function run() {
         '</p>' +
         (trail.length ? '<div class="small">Via ' + trail.join(' → ') + '</div>' : '') +
         (r.materials.length ? '<p class="small">' + esc(r.materials.join(' · ')) + '</p>' : '') +
-        (cc === 'CN'
-          ? '<p class="note">China-labelled address. Needs verification and excluded from traced weight.</p>'
+        evidencePanel(r, model) +
+        (r.edge?.records.length > 1
+          ? '<details><summary>Other records on this line</summary>' +
+            sorted(r.edge.records.filter((x) => x !== r)) +
+            '</details>'
           : '') +
         (name.includes('Riverside AD')
           ? '<p class="note">Digestion produces biogas and fertiliser. Individual farms are not named in this return. <a href="https://westlondonwaste.gov.uk/materials/food" target="_blank" rel="noopener">West London Waste ↗</a></p>'
@@ -287,6 +306,11 @@ async function run() {
       '</b><p>Traced to site</p></div></div><div class="bars">' +
       bars +
       '</div>' +
+      (state.routes !== 'all'
+        ? '<p class="note">' +
+          a.edges.filter((e) => enabled(state.mask, e.s) && filterRoute(e, state.routes)).length +
+          ' links on map. Totals and steps keep the full stream context. <button class="action" data-do="resetRoutes">Reset routes</button></p>'
+        : '') +
       '<div class="tabs"><button data-do="first" aria-pressed="' +
       !state.overseas +
       '">First stops</button><button data-do="abroad" aria-pressed="' +
@@ -321,6 +345,10 @@ async function run() {
         break;
       case 'return':
         branch(null);
+        break;
+      case 'resetRoutes':
+        $('scope').value = 'all';
+        $('scope').onchange();
         break;
       case 'locate':
         map.locate(state.selected, state.branch);
@@ -407,7 +435,7 @@ async function run() {
     if (small.matches && !e.target.closest('.right')) legend(false);
   });
   document.addEventListener('keydown', (e) => {
-    if ($('about').open) return;
+    if ($('about').open || $('audit').open) return;
     if (e.key === 'Escape') {
       if (!matches.hidden) {
         dismiss();

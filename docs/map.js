@@ -131,15 +131,17 @@ function wasteMap(model, state, events) {
     }
     c.restore();
   }
-  const buckets = Array.from({ length: 6 * 6 }, () => []);
-  let visibleEdges = [];
+  const dash = [[4, 4], [1, 5], [6, 4], [], []];
+  const buckets = Array.from({ length: 6 * 6 * 5 }, () => []);
+  let activeLines = [],
+    visibleEdges = [];
   function bake() {
     clear(routes);
     visibleEdges = [];
     const k = view.k;
     for (const arr of buckets) arr.length = 0;
     for (const e of model.edges) {
-      if (!enabled(state.mask, e.s)) continue;
+      if (!enabled(state.mask, e.s) || !filterRoute(e, state.routes)) continue;
       const [x, y] = screen(e.from),
         [u, v] = screen(e.to),
         [i, j] = screen(e.control);
@@ -153,14 +155,16 @@ function wasteMap(model, state, events) {
       const length = e.length * k;
       const grade = Math.min(5, Math.max(0, Math.floor(Math.log10(e.kg / 2000) * 1.23)));
       const p = { e, x, y, u, v, i, j, length, grade };
-      buckets[grade * 6 + e.s].push(p);
+      buckets[(state.confidence ? e.rank * 36 : 0) + grade * 6 + e.s].push(p);
       visibleEdges.push(p);
     }
     routes.lineCap = 'round';
     buckets.forEach((lines, index) => {
       if (!lines.length) return;
-      const grade = Math.floor(index / 6);
-      routes.strokeStyle = palette[index % 6];
+      const grade = Math.floor((index % 36) / 6);
+      const rank = Math.floor(index / 36);
+      routes.setLineDash(state.confidence ? dash[rank] : []);
+      routes.strokeStyle = state.confidence ? hues[rank] : palette[index % 6];
       routes.lineWidth =
         [0.48, 0.53, 0.62, 0.75, 1, 1.5][grade] * Math.max(0.8, Math.min(1.6, (k / 50) ** 0.18));
       routes.globalAlpha = [0.088, 0.14, 0.205, 0.28, 0.435, 0.71][grade];
@@ -218,11 +222,13 @@ function wasteMap(model, state, events) {
       shown = shown.filter((p) => trail.has(p.e));
     }
     if (state.overseas && !state.branch) shown = shown.filter((p) => p.e.abroad);
+    activeLines = shown;
     pins = [];
     if (a) {
       c.lineCap = 'round';
       for (const p of shown) {
-        const col = palette[p.e.s];
+        const col = state.confidence ? hues[p.e.rank] : palette[p.e.s];
+        c.setLineDash(state.confidence ? dash[p.e.rank] : []);
         c.beginPath();
         arc(c, p);
         c.strokeStyle = col;
@@ -236,6 +242,7 @@ function wasteMap(model, state, events) {
           pins.push(p);
         }
       }
+      c.setLineDash([]);
       c.globalAlpha = 1;
     }
     particles = shown
@@ -381,7 +388,7 @@ function wasteMap(model, state, events) {
         if (!inside([px, py], 10)) continue;
         const tail = Math.min(12 / length, t);
         c.globalAlpha = focus ? 0.98 : state.trace ? 0.23 : 0.85;
-        c.strokeStyle = palette[e.s];
+        c.strokeStyle = state.confidence ? hues[e.rank] : palette[e.s];
         c.lineWidth = focus ? 2.45 : 1.55;
         c.beginPath();
         c.moveTo(px, py);
@@ -444,7 +451,7 @@ function wasteMap(model, state, events) {
     if (name === 'world') {
       const bounds = [-6, 2, -72, -58];
       for (const e of state.selected?.edges || model.edges) {
-        if (!enabled(state.mask, e.s) || !e.abroad) continue;
+        if (!enabled(state.mask, e.s) || !filterRoute(e, state.routes) || !e.abroad) continue;
         for (const [x, y] of [e.from, e.to, e.control]) {
           bounds[0] = Math.min(bounds[0], x);
           bounds[1] = Math.max(bounds[1], x);
@@ -508,9 +515,28 @@ function wasteMap(model, state, events) {
     frame.style.cursor = '';
     $('tooltip').hidden = true;
   }
+  // Quadratic segments are tested only within the selected authority.
+  function routeAt(x, y) {
+    if (!state.selected) return;
+    const near = pins.find((p) => Math.hypot(x - p.u, y - p.v) < 8);
+    if (near) return near;
+    hit.lineWidth = 11;
+    return activeLines.find((p) => {
+      if (
+        x < Math.min(p.x, p.i, p.u) - 6 ||
+        x > Math.max(p.x, p.i, p.u) + 6 ||
+        y < Math.min(p.y, p.j, p.v) - 6 ||
+        y > Math.max(p.y, p.j, p.v) + 6
+      )
+        return false;
+      hit.beginPath();
+      arc(hit, p);
+      return hit.isPointInStroke(x, y);
+    });
+  }
   function move(x, y) {
     let a = pick(x, y);
-    const p = state.selected && pins.find((p) => Math.hypot(x - p.u, y - p.v) < 8);
+    const p = routeAt(x, y);
     if (!state.selected && a !== hover) {
       hover = a;
       paint();
@@ -557,7 +583,7 @@ function wasteMap(model, state, events) {
     if (!drag.moved && e.type === 'pointerup') {
       const x = e.clientX,
         y = e.clientY;
-      const p = state.selected && pins.find((p) => Math.hypot(x - p.u, y - p.v) < 8);
+      const p = routeAt(x, y);
       if (p) events.openPin(p.e);
       else events.select(pick(x, y));
     }
